@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Diorama / Blind study</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#24221e;color:#fbf7ea;font:15px/1.5 system-ui,sans-serif}
+main {width:min(100% - 48px,2560px);margin:35px auto}
+header,nav,section,.tools {display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+header {justify-content:space-between;gap:16px 32px;margin:0 0 25px}
+h1 {font:normal clamp(26px,3vw,39px)/1.12 Georgia,serif;margin:0;letter-spacing:-.02em}
+small,figcaption,.note {color:#cbc2ac}
+small {font-size:11px;letter-spacing:.21em;text-transform:uppercase;display:block;margin:0 0 10px}
+nav {gap:6px}
+button,select {font:inherit;color:inherit;padding:7px 14px;background:#33312c;border:1px solid #595447;border-radius:6px;cursor:pointer}
+button[aria-pressed=true] {color:#271d13;background:#f1d197;border-color:#f1d197}
+button:focus-visible,button:hover {outline:2px solid #dbb77b;outline-offset:2px}
+figure {margin:0;flex:1 1 440px;min-width:0}
+figcaption {font-size:14px;margin:0 0 8px;display:flex;gap:10px}
+b {font-weight:500;color:#efcc8d}
+img,video {width:100%;height:auto;display:block;image-rendering:pixelated}
+article {overflow:auto}
+.native img,.native video {width:auto;max-width:none}
+[hidden] {display:none!important}
+section {align-items:start;gap:18px;justify-content:center}
+.single figure {max-width:1280px}
+.tools {margin-top:19px;justify-content:space-between}
+.note {font-size:13px;max-width:80ch}
+label {white-space:nowrap}
+input {accent-color:#efcc8d}
+#play {margin-right:7px}
+@media(max-width:760px){main{width:calc(100% - 24px);margin:19px auto}button{font-size:13px;padding:7px 11px}}
+</style>
+<main>
+<header>
+<div><small>Afterbloom &nbsp; / &nbsp; Paper Diorama</small><h1>Blind scene comparison</h1></div>
+<nav aria-label="Lighting" id="modes"><button data-choice="day">Day</button><button data-choice="dusk">Dusk</button><button data-choice="night">Night</button><button data-choice="motion">Motion</button></nav>
+</header>
+<section id="pictures">
+<figure><figcaption><b>A</b> Bundled study</figcaption><article><img alt="Original paper island from the teaching example"><video muted loop playsinline controls hidden preload="none" src="study.mp4"></video></article></figure>
+<figure><figcaption><b>B</b> New scene</figcaption><article><img alt="The independently authored scene"><video muted loop playsinline controls hidden preload="none" src="../examples/Tidepost/proof/Tidepost.mp4"></video></article></figure>
+</section>
+<div class="tools">
+<nav id="layout" aria-label="Comparison view"><button data-choice="both">Side by side</button><button data-choice="study">A only</button><button data-choice="scene">B only</button></nav>
+<div><select aria-label="Language" id="language">
+<option value="en">English</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh-CN">简体中文</option>
+</select> <button id="play" hidden>Restart both</button><label><input type="checkbox" id="size"> Native pixels</label></div>
+</div>
+<p class="note">Use A and B to switch between full frames, or S for both. Select native pixels to inspect the original resolution. The clips use independent animation loops.</p>
+</main>
+<script>
+const qs = id => document.getElementById(id)
+const figs = [...document.querySelectorAll('figure')]
+const ids = ['study','scene']
+let light='dusk', layout='both'
+function select(bar,choice) {
+ for (const btn of qs(bar).children) btn.setAttribute('aria-pressed',btn.dataset.choice===choice)
+}
+function draw(){
+ select('modes',light)
+ select('layout',layout)
+ const motion=light==='motion'
+ qs('pictures').classList.toggle('single',layout!=='both')
+ qs('play').hidden=!motion||layout!=='both'
+ figs.forEach((fig,i)=>{
+  fig.hidden=layout!=='both'&&layout!==ids[i]
+  const image=fig.querySelector('img'), clip=fig.querySelector('video')
+  image.hidden=motion
+  clip.hidden=!motion
+  if(!motion) image.src=(i===0?'../skills/afterbloom-paper-diorama/references/images/study-':'../examples/Tidepost/proof/')+light+'.png'
+  if(!motion||fig.hidden) clip.pause()
+  else clip.play().catch(()=>{})
+ })
+}
+qs('modes').onclick=e=>{if(e.target.dataset.choice){light=e.target.dataset.choice;draw()}}
+qs('layout').onclick=e=>{if(e.target.dataset.choice){layout=e.target.dataset.choice;draw()}}
+qs('size').onchange=e=>qs('pictures').classList.toggle('native',e.target.checked)
+qs('play').onclick=()=>{for(const v of document.querySelectorAll('video')){v.currentTime=0;v.play().catch(()=>{})}}
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey)return
+ const view={a:'study',b:'scene',s:'both'}[e.key.toLowerCase()]
+ if(view){layout=view;draw()}
+})
+const labels={
+ en:['Blind scene comparison','Day','Dusk','Night','Motion','Bundled study','New scene','Side by side','A only','B only','Restart both',' Native pixels','Use A and B to switch between full frames, or S for both. Select native pixels to inspect the original resolution. The clips use independent animation loops.'],
+ ja:['二つのジオラマを比較','昼','夕暮れ','夜','動画','同梱の作例','新作','並べて表示','A のみ','B のみ','両方を再生し直す',' 実寸','A と B で全体画像を切り替え、S で両方を表示します。実寸で元の解像度を確認できます。動画のループ時間はそれぞれ異なります。'],
+ ko:['두 디오라마 비교','낮','석양','밤','영상','기본 예제','새 장면','나란히','A만','B만','둘 다 처음부터',' 원본 크기','A와 B로 전체 그림을 전환하거나 S로 둘 다 표시합니다. 원본 크기로 픽셀을 확인하세요. 두 영상의 반복 주기는 서로 다릅니다.'],
+ 'zh-CN':['独立创作对照','白天','黄昏','夜晚','动画','随附示例','新场景','并排','仅 A','仅 B','同时从头播放',' 原始尺寸','按 A 或 B 查看单幅全景，按 S 并排显示。选择原始尺寸可逐像素检查。两段动画的循环时长不同。']
+}
+function translate(code){
+ const t=labels[code]
+ document.documentElement.lang=code
+ document.title=t[0]
+ document.querySelector('h1').textContent=t[0]
+ Array.from(qs('modes').children).forEach((e,i)=>{e.textContent=t[i+1]})
+ figs.forEach((e,i)=>{e.querySelector('figcaption').lastChild.textContent=' '+t[i+5];e.querySelector('img').alt=t[i+5]})
+ Array.from(qs('layout').children).forEach((e,i)=>{e.textContent=t[i+7]})
+ qs('play').textContent=t[10]
+ qs('size').parentNode.lastChild.textContent=t[11]
+ document.querySelector('.note').textContent=t[12]
+}
+const locale=navigator.language.split('-')[0]
+qs('language').value=locale==='zh'?'zh-CN':(labels[locale]?locale:'en')
+qs('language').onchange=e=>translate(e.target.value)
+translate(qs('language').value)
+draw()
+</script>
+</html>

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Afterbloom 纸上微缩世界"
+  short_description: "用 Aseprite 和 Godot 制作、复现并评审经典 2:1 等距像素场景"

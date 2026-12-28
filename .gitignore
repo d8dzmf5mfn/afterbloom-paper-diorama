@@ -1,0 +1,15 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+.venv/
+.godot/
+*.uid
+*.import
+*.log
+.env
+.env.*
+/dist/
+/paper-*/
+/skills/paper-*/
+/examples/Tidepost/proof/frame_*.png
