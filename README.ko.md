@@ -33,6 +33,18 @@ python3 -B scripts/reproduce.py --out ../paper-proof --rebuild --lint --test --c
 
 [미술 지침](skills/afterbloom-paper-diorama/references/taste.ko.md) · [소재 제작](skills/afterbloom-paper-diorama/references/making.ko.md) · [렌더링](skills/afterbloom-paper-diorama/references/rendering.ko.md) · [애니메이션](skills/afterbloom-paper-diorama/references/motion.ko.md) · [조작과 검토](skills/afterbloom-paper-diorama/references/play.ko.md) · [재현 절차](skills/afterbloom-paper-diorama/references/reproduction.ko.md)
 
+## [2D 지형 지도](skills/afterbloom-paper-diorama/references/terrain.ko.md)
+
+모든 언어판에 지형 엔진이 들어 있습니다. 공통 데이터를 한 번 받거나 압축을 푼 스킬 폴더에서 다음 명령을 실행하세요. 편집용 원본은 선택 사항입니다.
+
+[공통 지형 데이터 · 413 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Data.zip) · [편집용 지형 원본 · 239 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Art.zip)
+
+```sh
+python3 -B scripts/terrain.py --out ../atlas --download --view
+```
+
+기존 강변 예제는 고정 시점입니다. 별도의 지형 뷰어에서는 네 방향으로 돌려 볼 수 있습니다. 좌우 방향키로 장소를 바꿉니다. 왼쪽 드래그로 이동하고 오른쪽 클릭으로 90도 회전합니다. Alt와 오른쪽 클릭은 역회전이며 가운데 버튼 드래그도 가능합니다. 휠은 1~4배, Home은 중심 복귀, L은 빛, W는 겨울, 스페이스는 정지입니다. 클릭하면 칸을 확인하거나 물결을 만들 수 있습니다.
+
 ## [Tidepost — 북쪽 모래톱](examples/Tidepost/README.ko.md)
 
 [Tidepost와 오프라인 비교 도구 다운로드](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/latest/download/Tidepost.zip). 압축을 풀고 `comparison/index.html`을 열면 두 장면을 같은 배율로 비교할 수 있습니다.

@@ -33,6 +33,18 @@ python3 -B scripts/reproduce.py --out ../paper-proof --rebuild --lint --test --c
 
 [美术规范](skills/afterbloom-paper-diorama/references/taste.zh-CN.md) · [素材制作](skills/afterbloom-paper-diorama/references/making.zh-CN.md) · [渲染流程](skills/afterbloom-paper-diorama/references/rendering.zh-CN.md) · [动画](skills/afterbloom-paper-diorama/references/motion.zh-CN.md) · [交互与验收](skills/afterbloom-paper-diorama/references/play.zh-CN.md) · [复现步骤](skills/afterbloom-paper-diorama/references/reproduction.zh-CN.md)
 
+## [2D 地形图集](skills/afterbloom-paper-diorama/references/terrain.zh-CN.md)
+
+四个语言包均包含地形引擎。共用的运行数据只需下载一次，也可以在解压后的技能文件夹中执行下方命令。可编辑原稿按需下载。
+
+[共用地形数据 · 413 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Data.zip) · [可编辑地形原稿 · 239 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Art.zip)
+
+```sh
+python3 -B scripts/terrain.py --out ../atlas --download --view
+```
+
+原河岸示例使用固定视角。独立地形查看器支持四方向旋转。 左右方向键切换地点。左键拖动平移，右键单击旋转 90°，Alt 加右键反向旋转，也可按住中键拖动。滚轮缩放 1–4 倍，Home 回到中心，L 切换光照，W 切换冬季，空格暂停。点击可查看格子坐标或在开放水面激起涟漪。
+
 ## [Tidepost — 北岬渡口](examples/Tidepost/README.zh-CN.md)
 
 [下载 Tidepost 和离线对比工具](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/latest/download/Tidepost.zip)。解压后打开 `comparison/index.html`，即可按相同倍率对比两幅场景。

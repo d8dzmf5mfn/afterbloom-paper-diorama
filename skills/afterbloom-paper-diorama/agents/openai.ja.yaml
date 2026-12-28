@@ -1,3 +1,3 @@
 interface:
   display_name: "Afterbloom ペーパージオラマ"
-  short_description: "Aseprite と Godot で往年の 2:1 ドット絵の街を制作・再現・講評"
+  short_description: "等角ドット絵の街、4方向の地形、動く滝と住民を制作・再現"

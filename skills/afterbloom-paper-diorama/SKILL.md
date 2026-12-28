@@ -1,9 +1,11 @@
 ---
 name: afterbloom-paper-diorama
-description: Reproduce, extend or critique the classic Afterbloom 2D isometric paper diorama when the brief calls for the old 96-colour Aseprite style, its car and NPC animations, its Godot renderer or the included study. Exclude current 3D, Blender and general game development work.
+description: Reproduce, extend or critique the classic Afterbloom 2D isometric paper diorama when the brief calls for the old 96-colour Aseprite style, its car and NPC animations, its Godot renderer or the included study. Exclude current 3D, Blender and general game development work. Classic 2D terrain, waterfalls and four camera directions.
 ---
 
 # Afterbloom Paper Diorama
+Open the original Atlantic terrain, mountain ranges, valleys, canyons, waterfalls and river basins with the [2D terrain guide](references/terrain.md).
+
 
 Use this edition for the legacy look. Keep it separate from the new 3D direction. Work on a copy. For a comparison, make changes only in the requested branch of the comparison.
 

@@ -33,6 +33,18 @@ python3 -B scripts/reproduce.py --out ../paper-proof --rebuild --lint --test --c
 
 [Art direction](skills/afterbloom-paper-diorama/references/taste.md) · [Making assets](skills/afterbloom-paper-diorama/references/making.md) · [Rendering](skills/afterbloom-paper-diorama/references/rendering.md) · [Animation](skills/afterbloom-paper-diorama/references/motion.md) · [Play and review](skills/afterbloom-paper-diorama/references/play.md) · [Reproduction](skills/afterbloom-paper-diorama/references/reproduction.md)
 
+## [2D Terrain Atlas](skills/afterbloom-paper-diorama/references/terrain.md)
+
+Each language ZIP includes the terrain engine. Download the shared runtime pack once, or use the command below from the extracted skill. The editable art pack is optional.
+
+[Shared terrain data · 413 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Data.zip) · [Editable terrain art · 239 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Art.zip)
+
+```sh
+python3 -B scripts/terrain.py --out ../atlas --download --view
+```
+
+The camera in the original bank study is fixed. The separate terrain viewer supports all four directions. Left and right arrows change sites. Drag with the left mouse button to pan. Right-click to turn 90°, Alt + right-click to turn back, or drag with the middle button. Scroll for 1–4× zoom. Home recentres, L changes the light, W switches winter and Space pauses. Click to inspect a cell or disturb open water.
+
 ## [Tidepost — North Spit](examples/Tidepost/README.md)
 
 [Download Tidepost and the offline comparison](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/latest/download/Tidepost.zip). After extracting the ZIP, open `comparison/index.html` to compare both scenes at the same scale.

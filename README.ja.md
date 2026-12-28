@@ -33,6 +33,18 @@ python3 -B scripts/reproduce.py --out ../paper-proof --rebuild --lint --test --c
 
 [美術指針](skills/afterbloom-paper-diorama/references/taste.ja.md) · [素材制作](skills/afterbloom-paper-diorama/references/making.ja.md) · [描画処理](skills/afterbloom-paper-diorama/references/rendering.ja.md) · [アニメーション](skills/afterbloom-paper-diorama/references/motion.ja.md) · [操作と講評](skills/afterbloom-paper-diorama/references/play.ja.md) · [再現手順](skills/afterbloom-paper-diorama/references/reproduction.ja.md)
 
+## [2D 地形アトラス](skills/afterbloom-paper-diorama/references/terrain.ja.md)
+
+全言語版に地形エンジンを収録しました。共通データを一度ダウンロードするか、展開したスキル内で次のコマンドを実行してください。編集用原稿は任意です。
+
+[共通地形データ · 413 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Data.zip) · [編集用地形素材 · 239 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Art.zip)
+
+```sh
+python3 -B scripts/terrain.py --out ../atlas --download --view
+```
+
+従来の川辺の作例は固定視点です。地形ビューアは4方向に回転できます。 左右キーで場所を変更。左ドラッグで移動、右クリックで90度回転、Alt と右クリックで逆回転。中央ボタンのドラッグでも回転できます。ホイールで1〜4倍、Home で中央に戻り、L で光、W で冬、スペースで停止。クリックでマスを調べ、水面に波紋を出せます。
+
 ## [Tidepost — 北の砂嘴](examples/Tidepost/README.ja.md)
 
 [Tidepost と比較ビューアをダウンロード](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/latest/download/Tidepost.zip)。展開後に `comparison/index.html` を開くと、二つの場面を同じ倍率で比べられます。

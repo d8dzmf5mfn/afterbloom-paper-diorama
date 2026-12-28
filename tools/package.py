@@ -32,6 +32,8 @@ def localize(original, locale):
     files = original.copy()
     if locale != "en":
         for rel in files:
+            if rel == "scripts/terrain.py":
+                files[rel] = files[rel].replace(b'LANGUAGE = "en"', f'LANGUAGE = "{locale}"'.encode())
             path = BASE / rel
             if path.suffix not in {".md", ".yaml"}:
                 continue
@@ -116,6 +118,11 @@ def build():
         print(path.name, len(files), "files")
     demo = example()
     hashes.append(f"{digest(demo.read_bytes())}  {demo.name}\n")
+    # The shared data and master archives are published separately from the four small editions.
+    for bundle in ("Terrain-Data", "Terrain-Art"):
+        entry = next(line for line in (BASE / "scripts/terrain.py").read_text(encoding="utf-8").splitlines()
+                     if line.strip().startswith(f'"{bundle}":'))
+        hashes.append(entry.split('"')[3] + "  " + bundle + ".zip\n")
     (OUTPUT / "SHA256SUMS").write_bytes("".join(hashes).encode())
 
 
