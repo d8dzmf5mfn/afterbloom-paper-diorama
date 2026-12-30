@@ -2,9 +2,9 @@
 
 # Afterbloom Paper Diorama
 
-Godot で小さな等角投影の町を作ってみましょう。家を描き、草地に川を通し、道をつなぐと、夕暮れには窓に明かりがともります。5 つのスキルを使って、絵作りから操作できるシーンまでを順に試せます。
+Godot で小さな等角投影の町を作ってみましょう。家を描き、草地に川を通し、道をつなぐと、夕暮れには窓に明かりがともります。6 つのスキルを使って、絵作りから操作できるシーンまでを順に試せます。
 
-**[キットをダウンロード](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/Afterbloom-Paper-Kit.zip)**　/　[19 秒のプレイ動画](examples/PaperTown/proof/PaperTown.mp4)　/　[5 つのスキルを見る](docs/kit/README.md)　/　[従来の v1.1.0 版](docs/classic/README.md)
+**[キットをダウンロード](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/Afterbloom-Paper-Kit.zip)**　/　[19 秒のプレイ動画](examples/PaperTown/proof/PaperTown.mp4)　/　[6 つのスキルを見る](docs/kit/README.md)　/　[従来の v1.1.0 版](docs/classic/README.md)
 
 ![夕暮れの Paper Town。川沿いの 5 軒の家が広場につながる様子](examples/PaperTown/proof/dusk.png)
 
@@ -23,19 +23,26 @@ godot --path examples/PaperTown/godot
 | --- | --- |
 | ![建設前の昼景](examples/PaperTown/proof/start.png) | ![道がつながった後の夜景](examples/PaperTown/proof/night.png) |
 
+## 4 方向からフィヨルドを造形する
+
+従来の地形アトラスにもフィヨルドの滝が収録されています。[自然の絶景ワークショップ](skills/afterbloom-paper-wonders/README.md)では、レシピから地形を描き直し、2 種類の稜線を比較して、高さマップと滝の始点・着水点の座標を書き出せます。Python、Pillow、Lua 5.4、Godot 4.7.2 があれば、アトラス全体を入手せずにオフラインで試せます。単独で導入する場合は、共有ソースを含む個別 ZIP を展開してください。
+
+![4 方向からフィヨルドを造形する](skills/afterbloom-paper-wonders/saddle.png)
+
 ## テーマを選ぶ
 
-**一括**の [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/Afterbloom-Paper-Kit.zip) には、独立した 5 つのスキルフォルダーと Paper Town が 1 部入っています。**プレイのみ**なら [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/PaperTown.zip) を選びます。**テーマ別**に、次のガイドを読むか、個別の ZIP を展開することもできます。
+**一括**の [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/Afterbloom-Paper-Kit.zip) には、独立した 6 つのスキルフォルダーと Paper Town が 1 部入っています。**プレイのみ**なら [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/PaperTown.zip) を選びます。**テーマ別**に、次のガイドを読むか、個別の ZIP を展開することもできます。
 
 | ガイド | オフラインでできること | 個別 ZIP |
 | --- | --- | --- |
-| [アートとモデル](skills/afterbloom-paper-art/README.md) | 家のレイヤーを編集し、色、法線、発光の画像を合わせます。 | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-art.zip) |
-| [地形と描画](skills/afterbloom-paper-terrain/README.md) | 連続した川岸、対応する 5 枚の画像と 5 つのシェーダーを調べます。 | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-terrain.zip) |
-| [UI と操作感](skills/afterbloom-paper-ui/README.md) | ビットマップ文字の間隔、ツールの状態、時計の逆再生を確認します。 | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-ui.zip) |
-| [建設の手順](skills/afterbloom-paper-construction/README.md) | 敷地を判定し、道がつながらない原因を調べ、編集を取り消します。 | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-construction.zip) |
-| [音楽制作](skills/afterbloom-paper-music/README.md) | オリジナルのループ曲の依頼文とクロスフェードを設計します。文章のみです。 | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-music.zip) |
+| [アートとモデル](skills/afterbloom-paper-art/README.md) | 家のレイヤーを編集し、色、法線、発光の画像を合わせます。 | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-art.zip) |
+| [地形と描画](skills/afterbloom-paper-terrain/README.md) | 連続した川岸、対応する 5 枚の画像と 5 つのシェーダーを調べます。 | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-terrain.zip) |
+| [自然の絶景](skills/afterbloom-paper-wonders/README.md) | 片側の尾根を低くし、水流の幅を変えて水面の反射を確かめます。 | [afterbloom-paper-wonders.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-wonders.zip) |
+| [UI と操作感](skills/afterbloom-paper-ui/README.md) | ビットマップ文字の間隔、ツールの状態、時計の逆再生を確認します。 | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-ui.zip) |
+| [建設の手順](skills/afterbloom-paper-construction/README.md) | 敷地を判定し、道がつながらない原因を調べ、編集を取り消します。 | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-construction.zip) |
+| [音楽制作](skills/afterbloom-paper-music/README.md) | オリジナルのループ曲の依頼文とクロスフェードを設計します。文章のみです。 | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-music.zip) |
 
-[7 つの ZIP のチェックサム](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/SHA256SUMS) / [v1.2.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
+[8 つの ZIP のチェックサム](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/SHA256SUMS) / [v1.3.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
 
 ## Codex にインストールする
 
@@ -43,7 +50,7 @@ godot --path examples/PaperTown/godot
 
 > `$afterbloom-paper-art` で 2 × 2 マスのパン屋を設計してください。2 倍表示で入口が見え、夜にどの窓が光るか分かるようにしてください。
 
-リポジトリの入口は 4 言語に対応しています。新しい 5 つのガイドとゲーム画面は英語です。インストールせずに Markdown として読むこともできます。
+リポジトリの入口は 4 言語に対応しています。6 つのガイドとゲーム画面は英語です。インストールせずに Markdown として読むこともできます。
 
 ## クリックから描画まで
 

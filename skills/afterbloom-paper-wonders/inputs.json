@@ -1,0 +1,42 @@
+{
+  "aseprite/atlantic/fjord/build.lua": [
+    "skills/afterbloom-paper-diorama/terrain/aseprite/atlantic/fjord/build.lua",
+    "a8b2ecf84c133f4d6bc4b3da8727a4d96fbce45674435df4803d3755eebb1662"
+  ],
+  "aseprite/atlantic/fjord/fjord_sources.lua": [
+    "skills/afterbloom-paper-diorama/terrain/aseprite/atlantic/fjord/fjord_sources.lua",
+    "dcce33f5b52bbd892e0faaa8d68d5f0c841ed9dd8d3f483a53d6b5693343eb02"
+  ],
+  "aseprite/atlantic/fjord/fjord_pines.lua": [
+    "skills/afterbloom-paper-diorama/terrain/aseprite/atlantic/fjord/fjord_pines.lua",
+    "b896e2d44f4d016f1cd3aa01f008fd0126a7b362a5d92c1184930f0a8e8a97f5"
+  ],
+  "aseprite/atlantic/fjord/banks.json": [
+    "skills/afterbloom-paper-diorama/terrain/aseprite/atlantic/fjord/banks.json",
+    "43738cc93acd98e7e4bfa846186bf5876361114b5fc3ee1c142031e8756f8822"
+  ],
+  "aseprite/scripts_iso/iso_lib.lua": [
+    "skills/afterbloom-paper-diorama/terrain/aseprite/scripts_iso/iso_lib.lua",
+    "e1df90bfe568d02edde89c923c9900ba67324a9e4254c5bd731927717604cbd4"
+  ],
+  "aseprite/palettes/afterbloom_iso_paper.gpl": [
+    "skills/afterbloom-paper-diorama/terrain/aseprite/palettes/afterbloom_iso_paper.gpl",
+    "7e5a885b3c7c993bcdedd96d7593ffd4fb532c34a83335f793e7df87ee47b77e"
+  ],
+  "shaders/iso_diorama_grade.gdshader": [
+    "examples/PaperTown/godot/shaders/iso/iso_diorama_grade.gdshader",
+    "39ea39dff9fdbb9f30f71cb7f7538b796f367ff202674d31a926ee69a28edfd7"
+  ],
+  "shaders/iso_water_reflection.gdshader": [
+    "examples/PaperTown/godot/shaders/iso/iso_water_reflection.gdshader",
+    "a5a3bc4f00a5b5a3ba7eba3d8310a93283dd448c9a3cc20f0c557cbc39ca4dab"
+  ],
+  "shaders/iso_shadow_composite.gdshader": [
+    "examples/PaperTown/godot/shaders/iso/iso_shadow_composite.gdshader",
+    "f93f7e6d509406ed8e8f112df68e3c217c5a7f5343d90a9f600e77a7f1eee48b"
+  ],
+  "raster.lua": [
+    "examples/PaperTown/tools/raster.lua",
+    "17ff403f9e31ce362b7bf0d0ca38701923f51381bae398174612dc529606d790"
+  ]
+}

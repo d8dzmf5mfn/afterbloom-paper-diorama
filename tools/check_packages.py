@@ -1,12 +1,13 @@
 """Verify a distribution directory in isolated temporary folders. Python 3.10+."""
 import argparse
+import json
 from hashlib import sha256
 from pathlib import Path, PurePosixPath
 import re
 import tempfile
 from zipfile import ZipFile
 
-SKILLS = ["afterbloom-paper-" + part for part in ("art", "terrain", "ui", "construction", "music")]
+SKILLS = ["afterbloom-paper-" + part for part in ("art", "terrain", "ui", "construction", "music", "wonders")]
 KIT = "Afterbloom-Paper-Kit"
 LEGACY = "afterbloom-paper-diorama"
 LANGS = ("en", "ja", "ko", "zh-CN")
@@ -86,6 +87,11 @@ def skill(root):
             f"Invalid frontmatter in {name}")
     ui = (root / "agents/openai.yaml").read_text(encoding="utf-8")
     require("$" + name + " " in ui and "short_description:" in ui, f"Invalid metadata for {name}")
+    if name.endswith("-wonders"):
+        shared = json.loads((root / "inputs.json").read_text())
+        require(len(shared) == 10 and all(path_ok(n) for n in shared), "Invalid source index")
+        require(inventory(root / "shared") == {n: v[1] for n, v in shared.items()},
+                "Missing, changed or extra offline source")
     if name.endswith("-music"):
         require(all(p.suffix in {".md", ".yaml"} or p.name == "SHA256SUMS"
                     for p in root.rglob("*") if p.is_file()), "Music guide must contain text only")
@@ -123,7 +129,7 @@ def check(dist, legacy=False):
             expected.update("skills/" + name + "/" + f for f in files)
         require(set(inventory(kit)) == expected, "Unexpected kit files")
         count = check_links(kit, kit.rglob("*.md"))
-        print(f"PASS {KIT}  {len(expected)} files  {count} local links  five skills and PaperTown identical")
+        print(f"PASS {KIT}  {len(expected)} files  {count} local links  six skills and PaperTown identical")
         if legacy:
             old = hashes(dist / "SHA256SUMS")
             editions = {f"{LEGACY}-{lang}.zip" for lang in LANGS}
@@ -147,7 +153,7 @@ def check(dist, legacy=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("dist", type=Path, help="Folder holding seven new ZIPs and Paper-Kit.sha256")
+    parser.add_argument("dist", type=Path, help="Folder holding eight new ZIPs and Paper-Kit.sha256")
     parser.add_argument("--legacy", action="store_true", help="Also verify the original editions and local index")
     args = parser.parse_args()
     check(args.dist.resolve(), args.legacy)

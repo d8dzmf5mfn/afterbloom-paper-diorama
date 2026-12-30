@@ -1,5 +1,6 @@
 """Build the independent skills and combined kit from the reviewed, local file list."""
 from hashlib import sha256
+import json
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
@@ -32,9 +33,65 @@ REFS = {
     "construction": (
         "proof/route.png", "godot/scripts/board.gd", "godot/scripts/iso/iso_grid_math.gd",
     ),
+    "wonders": (),
     "music": ("MUSIC.md",),
 }
 
+
+# Only these workshop inputs are eligible for redistribution. The repository
+# reuses the existing files. Offline archives include the exact pinned copies.
+WONDERS = (
+    "LICENSES.md",
+    "example/grove.json",
+    "example/inlet.gd",
+    "example/inlet.tscn",
+    "example/project.template",
+    "inputs.json",
+    "recipes/classic.json",
+    "recipes/saddle.json",
+    "reference.json",
+    "saddle.png",
+    "scripts/portable.lua",
+    "scripts/shore.py",
+    "scripts/workshop.py",
+    "shore/depth0.png",
+    "shore/depth1.png",
+    "shore/depth2.png",
+    "shore/depth3.png",
+    "shore/ground0.png",
+    "shore/ground1.png",
+    "shore/ground2.png",
+    "shore/ground3.png",
+    "shore/ground_n0.png",
+    "shore/ground_n1.png",
+    "shore/ground_n2.png",
+    "shore/ground_n3.png",
+    "shore/pine0.png",
+    "shore/pine0_n.png",
+    "shore/pine1.png",
+    "shore/pine1_n.png",
+    "shore/river_bed0.png",
+    "shore/river_bed1.png",
+    "shore/river_bed2.png",
+    "shore/river_bed3.png",
+    "shore/river_mask0.png",
+    "shore/river_mask1.png",
+    "shore/river_mask2.png",
+    "shore/river_mask3.png",
+    "shore/scales.json",
+)
+SHARED = (
+    "aseprite/atlantic/fjord/banks.json",
+    "aseprite/atlantic/fjord/build.lua",
+    "aseprite/atlantic/fjord/fjord_pines.lua",
+    "aseprite/atlantic/fjord/fjord_sources.lua",
+    "aseprite/palettes/afterbloom_iso_paper.gpl",
+    "aseprite/scripts_iso/iso_lib.lua",
+    "raster.lua",
+    "shaders/iso_diorama_grade.gdshader",
+    "shaders/iso_shadow_composite.gdshader",
+    "shaders/iso_water_reflection.gdshader",
+)
 
 def copies(key):
     folder = "references" if key == "music" else "assets"
@@ -72,6 +129,16 @@ def manifest(files):
 def module(key, demo):
     root = ROOT / "skills" / (PREFIX + key)
     entries = {f: read(root, f) for f in BASE_FILES}
+    if key == "wonders":
+        entries.update({name: read(root, name) for name in WONDERS})
+        shared = json.loads(entries["inputs.json"])
+        if sorted(shared) != list(SHARED):
+            raise ValueError("Unexpected Natural Wonders dependency set")
+        for name, (source, expected) in shared.items():
+            data = read(ROOT, source)
+            if digest(data) != expected:
+                raise ValueError(f"Unexpected Natural Wonders source {source}")
+            entries["shared/" + name] = data
     for dest, source in copies(key).items():
         entries[dest] = read(root, dest)
         if entries[dest] != demo[source]:
@@ -106,14 +173,14 @@ def build(out):
     kit["SHA256SUMS"] = manifest(kit)
     outputs.append(archive(out, KIT, kit))
     lines = ["# Afterbloom Paper Diorama", "", "Open the README inside your chosen ZIP. "
-             "The kit contains the five skill folders and one copy of Paper Town.", "",
+             "The kit contains the six skill folders and one copy of Paper Town.", "",
              "| Local download | Bytes |", "| --- | ---: |"]
     sums = []
     for p in [outputs[-1], *outputs[1:-1], outputs[0]]:
         lines.append(f"| [{p.name}]({p.name}) | {p.stat().st_size:,} |")
         sums.append(f"{digest(p.read_bytes())}  {p.name}\n")
     (out / "Paper-Kit.sha256").write_bytes("".join(sums).encode())
-    lines.extend(["", "[Verify these seven ZIPs](Paper-Kit.sha256)", "",
+    lines.extend(["", "[Verify these eight ZIPs](Paper-Kit.sha256)", "",
                   "## Classic edition", "",
                   "Choose one language. All four editions use the same ID.", ""])
     for filename in ["Tidepost.zip"] + [f"afterbloom-paper-diorama-{locale}.zip"

@@ -1,0 +1,24 @@
+{
+  "north_height": 0.89,
+  "south_height": 1.09,
+  "fracture_scale": 1.18,
+  "pine_bias": -0.14,
+  "north_widths": [
+    4,
+    7,
+    4,
+    2,
+    6,
+    5,
+    2
+  ],
+  "south_widths": [
+    5,
+    2,
+    7,
+    3,
+    4,
+    2,
+    2
+  ]
+}

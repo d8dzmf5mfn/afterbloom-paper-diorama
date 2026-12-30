@@ -7,32 +7,52 @@ python3 -B tools/package.py
 python3 -B tools/check_packages.py dist --legacy
 ```
 
-Open `dist/README.md` for a local index. Share a skill as its entire ZIP. In a project checkout, the corresponding folder under `skills/` can also be copied directly.
+Open `dist/README.md` for a local index. Share a skill as its entire ZIP. The Natural Wonders source folder reads shared dependencies from the checkout. Use its ZIP when installing separately.
 
 ## What the builder writes
 
 | Output | Contents |
 | --- | --- |
-| `afterbloom-paper-{art,terrain,ui,construction,music}.zip` | Five separate ZIPs. Each has one named folder with a landing README, SKILL.md, agent metadata, local references and a checksum file. |
+| `afterbloom-paper-{art,terrain,ui,construction,music,wonders}.zip` | Six separate ZIPs. Each has one named folder with a landing README, SKILL.md, agent metadata, local references and a checksum file. |
 | `PaperTown.zip` | Self-contained example. Unpack and follow [the game guide](../examples/PaperTown/README.md). |
-| `Afterbloom-Paper-Kit.zip` | [Kit instructions](kit/README.md), the five skill folders, one identical copy of the example and a combined manifest. |
-| `Paper-Kit.sha256` | SHA-256 values of the seven new ZIPs. |
+| `Afterbloom-Paper-Kit.zip` | [Kit instructions](kit/README.md), the six skill folders, one identical copy of the example and a combined manifest. |
+| `Paper-Kit.sha256` | SHA-256 values of the eight new ZIPs. |
 | `afterbloom-paper-diorama-{en,ja,ko,zh-CN}.zip` and `Tidepost.zip` | The five existing local builds. The four translations share a single legacy ID. |
 | `SHA256SUMS` | Original seven entries, including the two separately hosted [classic terrain packs](classic/README.md). |
 
-`tools/paper_kit.py` lists the allowed module files. Each example asset must match the corresponding entry in Paper Town’s source inventory. If a mirror changes, check [its origin](../examples/PaperTown/SOURCES.md) before changing the asset or inventory. The kit’s README rewrites source links to point into its own folders. Every new ZIP uses sorted paths, a fixed timestamp and DEFLATE level 9. Archive bytes may vary between compressor versions. Compare decoded assets and file manifests when changing toolchains.
+`tools/paper_kit.py` lists the allowed module files. Each Paper Town copy must match the corresponding entry in Paper Town’s source inventory. If a mirror changes, check [its origin](../examples/PaperTown/SOURCES.md) before changing the asset or inventory. The kit’s README rewrites source links to point into its own folders. Every new ZIP uses sorted paths, a fixed timestamp and DEFLATE level 9. Archive bytes may vary between compressor versions. Compare decoded assets and file manifests when changing toolchains.
 
-The [v1.2.0 tracked download checksum file](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/SHA256SUMS) is the same seven-entry list as `dist/Paper-Kit.sha256`. Save it as `Paper-Kit.sha256` to run the checker below. In a source build, `dist/SHA256SUMS` remains the separate legacy list.
+The [v1.3.0 tracked download checksum file](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/SHA256SUMS) is the same eight-entry list as `dist/Paper-Kit.sha256`. Save it as `Paper-Kit.sha256` to run the checker below. In a source build, `dist/SHA256SUMS` remains the separate legacy list.
 
 ## Check without a checkout
 
-Copy just the seven new ZIPs, `Paper-Kit.sha256` and [check_packages.py](../tools/check_packages.py) into an empty folder. From that folder run the following command.
+Copy just the eight new ZIPs, `Paper-Kit.sha256` and [check_packages.py](../tools/check_packages.py) into an empty folder. From that folder run the following command.
 
 ```sh
 python3 -B check_packages.py .
 ```
 
-The checker verifies the ZIP hashes, names and CRCs, extracts into temporary directories, checks all internal manifests, resolves local Markdown links and compares the skill and example files against the combined kit. It also checks the skill IDs, required metadata and text-only music contents. With `--legacy`, keep the generated classic ZIPs, `README.md` and `SHA256SUMS` alongside the seven new ZIPs. The two external Atlas archives are checked only when supplied. A checksum can detect local changes. It does not authenticate a publisher.
+The checker verifies the ZIP hashes, names and CRCs, extracts into temporary directories, checks all internal manifests, resolves local Markdown links and compares the skill and example files against the combined kit. It also checks the skill IDs, required metadata and text-only music contents. With `--legacy`, keep the generated classic ZIPs, `README.md` and `SHA256SUMS` alongside the eight new ZIPs. The two external Atlas archives are checked only when supplied. A checksum can detect local changes. It does not authenticate a publisher.
+
+## Check Natural Wonders separately
+
+Follow [the workshop](../skills/afterbloom-paper-wonders/README.md) from the standalone folder, complete checkout or kit. Build both recipes in new output folders. The classic control verifies all sixteen decoded image hashes and four anchors. Use `--verify` in the generated projects for native timing and sheet registration. Compare captures on the same driver. These checks do not measure visual quality.
+
+The source index lists ten files reused from the repository. The packager checks their digests and supplies the exact files under `shared/` in both ZIPs. The checker also compares each copy to the index. The twenty-five local shore files can be re-extracted with the optional, verified v1.1.0 Terrain-Data pack. No Atlas download is needed to author the relief.
+
+### Other classic studies
+
+The classic Atlas already contains twenty sites. The following paths under [the pinned Atlas](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/tree/484984f07b6183db41dae9989a263ab598e8f937/skills/afterbloom-paper-diorama/terrain) identify existing techniques for further study. Only the fjord is an independent recipe workshop.
+
+| Study | Painter under `aseprite/atlantic/` | Runtime under `godot/scripts/iso/` |
+| --- | --- | --- |
+| Fjord | `fjord/build.lua`, `fjord/fjord_sources.lua` | `iso_fjord_view.gd` |
+| Iguazú | `iguazu/basin.lua`, `iguazu/curtains.lua` | `iso_iguazu.gd`, `iso_animated_basin.gd` |
+| Andean headwaters | `andes/andes.lua`, `andes/rapids.lua` | `iso_andes.gd` |
+| Grand Canyon | `grand_canyon/relief.lua`, `grand_canyon/plates.lua` | `iso_grand_canyon.gd`, `iso_canyon_fit.gd` |
+| Canadian Shield | `canadian_shield/build.lua`, `canadian_shield/brook_edge.lua` | `iso_canadian_shield.gd` |
+| Amazon and Mississippi | `amazon/current.lua`, `mississippi/floodplain.lua` | `iso_amazon.gd`, `iso_mississippi.gd` |
+| Saltwind Inlet | `saltwind/littoral.lua`, `saltwind/surf.lua` | `iso_saltwind.gd` |
 
 ## Check the game separately
 
@@ -55,6 +75,8 @@ The new archives include English instructions and selected 2D technical samples.
 
 
 ## Licenses
+
+The sixth skill, [Natural Wonders](../skills/afterbloom-paper-wonders/LICENSES.md), has its own scope for the workshop software, selected classic files and local artwork. Its notice travels with each generated project. The table below continues to cover the original five skills, the packaging tools and Paper Town, including identical files in v1.3.0.
 
 The following paths identify the software and visual material covered by this release. Each scope also applies to the identical files in the corresponding v1.2.0 ZIPs. The five skill folders are `skills/afterbloom-paper-art/`, `skills/afterbloom-paper-terrain/`, `skills/afterbloom-paper-ui/`, `skills/afterbloom-paper-construction/` and `skills/afterbloom-paper-music/`.
 

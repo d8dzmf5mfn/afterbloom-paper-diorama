@@ -1,0 +1,4 @@
+interface:
+  display_name: "Afterbloom Natural Wonders"
+  short_description: "Shape a fjord and animate seven falling streams"
+  default_prompt: "Use $afterbloom-paper-wonders to shape a lower northern ridge and wider falls, then check the waterline in all four views."

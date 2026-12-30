@@ -2,9 +2,9 @@
 
 # Afterbloom Paper Diorama
 
-Build a tiny isometric town in Godot. Start with a cottage, trace a river through the grass, then lay a road and watch the windows light up at dusk. Five independent skills take you from the first pixel to a playable scene.
+Build a tiny isometric town in Godot. Start with a cottage, trace a river through the grass, then lay a road and watch the windows light up at dusk. Six independent skills take you from the first pixel to a playable scene.
 
-**[Download the kit](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/Afterbloom-Paper-Kit.zip)**　/　[Watch 19 seconds of play](examples/PaperTown/proof/PaperTown.mp4)　/　[Explore the five-skill kit](docs/kit/README.md)　/　[Find the original v1.1.0 edition](docs/classic/README.md)
+**[Download the kit](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/Afterbloom-Paper-Kit.zip)**　/　[Watch 19 seconds of play](examples/PaperTown/proof/PaperTown.mp4)　/　[Explore the six-skill kit](docs/kit/README.md)　/　[Find the original v1.1.0 edition](docs/classic/README.md)
 
 ![Paper Town at dusk with five cottages linked to a central plaza beside the stream](examples/PaperTown/proof/dusk.png)
 
@@ -23,19 +23,26 @@ Select **Cottage** and place two homes beside the stream. Choose **Road** to lin
 | --- | --- |
 | ![Daylight before building](examples/PaperTown/proof/start.png) | ![Lamplight after the last road](examples/PaperTown/proof/night.png) |
 
+## Shape a fjord in four views
+
+The classic Atlas already includes Fjord Falls. The [Natural Wonders workshop](skills/afterbloom-paper-wonders/README.md) lets you rebuild it from a recipe, compare two skylines and export a height map and waterfall coordinates. Use Python, Pillow, Lua 5.4 and Godot 4.7.2. It runs offline without the full Atlas. For individual installation, unpack the workshop ZIP so the shared sources travel with it.
+
+![Shape a fjord in four views](skills/afterbloom-paper-wonders/saddle.png)
+
 ## Choose your workshop
 
-**All five** — [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/Afterbloom-Paper-Kit.zip) includes five independent skill folders and one copy of Paper Town. **Just play** — choose [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/PaperTown.zip). **One topic** — open a guide below or extract its standalone ZIP.
+**All six** — [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/Afterbloom-Paper-Kit.zip) includes six independent skill folders and one copy of Paper Town. **Just play** — choose [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/PaperTown.zip). **One topic** — open a guide below or extract its standalone ZIP.
 
 | Guide | What you can try offline | Individual ZIP |
 | --- | --- | --- |
-| [Art and models](skills/afterbloom-paper-art/README.md) | Edit a layered cottage and align its colour, normal and glow maps. | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-art.zip) |
-| [Terrain and rendering](skills/afterbloom-paper-terrain/README.md) | Inspect a continuous bank, five registered surfaces and five shaders. | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-terrain.zip) |
-| [UI and interaction](skills/afterbloom-paper-ui/README.md) | Read the bitmap tray, inspect glyph spacing and reverse a clock animation. | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-ui.zip) |
-| [Construction workflow](skills/afterbloom-paper-construction/README.md) | Test a blocked site, diagnose a missing link and restore a road. | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-construction.zip) |
-| [Music production](skills/afterbloom-paper-music/README.md) | Write an original loop brief and plan a crossfade. Text only. | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-music.zip) |
+| [Art and models](skills/afterbloom-paper-art/README.md) | Edit a layered cottage and align its colour, normal and glow maps. | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-art.zip) |
+| [Terrain and rendering](skills/afterbloom-paper-terrain/README.md) | Inspect a continuous bank, five registered surfaces and five shaders. | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-terrain.zip) |
+| [Natural Wonders](skills/afterbloom-paper-wonders/README.md) | Lower one ridge, widen a stream and watch its reflection move. | [afterbloom-paper-wonders.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-wonders.zip) |
+| [UI and interaction](skills/afterbloom-paper-ui/README.md) | Read the bitmap tray, inspect glyph spacing and reverse a clock animation. | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-ui.zip) |
+| [Construction workflow](skills/afterbloom-paper-construction/README.md) | Test a blocked site, diagnose a missing link and restore a road. | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-construction.zip) |
+| [Music production](skills/afterbloom-paper-music/README.md) | Write an original loop brief and plan a crossfade. Text only. | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-music.zip) |
 
-[Verify the seven ZIPs](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/SHA256SUMS) / [v1.2.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
+[Verify the eight ZIPs](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/SHA256SUMS) / [v1.3.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
 
 ## Install in Codex
 
@@ -43,7 +50,7 @@ Copy the folders you want from `skills/` into `~/.agents/skills/` for yourself o
 
 > Use `$afterbloom-paper-art` to sketch a bakery for a 2 × 2 lot. Keep the front door readable at 2× and show which windows should glow at night.
 
-The four repository introductions cover the same choices. The five new guides and game UI use English. You can read any workshop as ordinary Markdown.
+The four repository introductions cover the same choices. The six guides and game UI use English. You can read any workshop as ordinary Markdown.
 
 ## How one click reaches the screen
 

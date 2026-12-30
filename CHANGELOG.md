@@ -1,3 +1,11 @@
+# Afterbloom Paper Diorama v1.3.0
+
+[Try Natural Wonders](skills/afterbloom-paper-wonders/README.md) / [Get the workshop](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-wonders.zip) / [Get the six-skill kit](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/Afterbloom-Paper-Kit.zip)
+
+- Rebuild the classic fjord from a recipe, adjust both ridges and seven streams per visible bank, and compare four views in a small Godot project. Export a 16-bit height map and per-stream coordinates.
+- Check the reference pixels, pivots, animation phases and package dependencies offline. The local shoreline and ten shared files travel with the workshop. The full Terrain Atlas remains optional.
+- The underlying painters, sites and shaders were already public. The five earlier standalone skills, Paper Town and v1.1.0 downloads are unchanged.
+
 # Afterbloom Paper Diorama v1.2.0
 
 The seven downloadable archives and their checksums are versioned repository files under downloads/v1.2.0/. GitHub Release assets are separate.
