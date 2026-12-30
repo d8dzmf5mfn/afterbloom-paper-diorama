@@ -1,65 +1,71 @@
-[English](README.md) · [日本語](README.ja.md) · **한국어** · [简体中文](README.zh-CN.md)
+[English](README.md) / [日本語](README.ja.md) / **한국어** / [简体中文](README.zh-CN.md)
 
-# Afterbloom 종이 디오라마
+# Afterbloom Paper Diorama
 
-Godot에서 2:1 등각 투영 픽셀 장면을 만드는 Codex 스킬입니다. Aseprite Lua와 96색 팔레트로 그림을 그리고 나뭇잎, 물결, 그림자, 차량과 주민에 움직임을 더합니다.
+Godot에서 작은 아이소메트릭 마을을 만들어 보세요. 집 한 채를 그리고 풀밭에 물길을 낸 뒤 길을 이으면, 해 질 무렵 창문에 불이 켜집니다. 다섯 가지 독립 스킬로 첫 픽셀부터 직접 조작할 수 있는 장면까지 만들어 볼 수 있습니다.
 
-**[스킬 다운로드 · 한국어](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/latest/download/afterbloom-paper-diorama-ko.zip)**　[나룻배 영상](examples/Tidepost/proof/Tidepost.mp4)　[차량과 주민 동작 영상](preview/study.mp4)
+**[통합 키트 다운로드](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/Afterbloom-Paper-Kit.zip)**　/　[19초 플레이 영상](examples/PaperTown/proof/PaperTown.mp4)　/　[스킬 다섯 개 둘러보기](docs/kit/README.md)　/　[기존 v1.1.0 버전](docs/classic/README.md)
 
-![Tidepost — 북쪽 모래톱](examples/Tidepost/proof/dusk.png)
+![해 질 무렵 시냇가의 다섯 집이 중앙 광장으로 이어진 Paper Town](examples/PaperTown/proof/dusk.png)
 
-| [낮](examples/Tidepost/proof/day.png) | [밤](examples/Tidepost/proof/night.png) |
+## Paper Town 플레이하기
+
+**Godot 4.7.2**의 Forward+에서 `examples/PaperTown/godot/project.godot`를 열고 **F5**를 누르세요. 텍스처가 포함되어 있어 에이전트, 플러그인, 추가 팩 없이 오프라인으로 플레이할 수 있습니다. 저장소나 통합 키트의 최상위 폴더에서 다음 명령을 실행해도 됩니다.
+
+```sh
+godot --headless --path examples/PaperTown/godot --import
+godot --path examples/PaperTown/godot
+```
+
+**Cottage**로 집 두 채를 더 짓고 **Road**로 길을 최대 열 칸 놓아 다섯 집을 금색 광장에 연결하세요. 대각선으로 맞닿으면 연결되지 않습니다. **G**로 지붕 아래의 길을 보고 **Z**로 실행을 취소하고 **L**로 조명을 바꿀 수 있습니다. [처음 네 칸을 놓은 모습](examples/PaperTown/proof/route.png)과 [조작 안내](examples/PaperTown/README.md)를 확인해 보세요.
+
+| 건설 전의 낮 | 길을 완성한 뒤의 밤 |
 | --- | --- |
-| ![낮](examples/Tidepost/proof/day.png) | ![밤](examples/Tidepost/proof/night.png) |
+| ![건설 전의 낮](examples/PaperTown/proof/start.png) | ![길을 완성한 뒤의 밤](examples/PaperTown/proof/night.png) |
 
-## 스킬 사용법
+## 주제 선택하기
 
-원하는 언어의 ZIP을 풀고 `afterbloom-paper-diorama` 폴더 전체를 `~/.codex/skills/` 아래에 놓은 뒤 새 세션을 엽니다. 네 언어판은 스킬 ID가 같으므로 하나만 설치하세요.
+**통합 키트** [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/Afterbloom-Paper-Kit.zip)에는 독립된 스킬 폴더 다섯 개와 Paper Town 한 부가 들어 있습니다. **플레이만** 하려면 [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/PaperTown.zip)을 선택하세요. **한 가지 주제**만 필요하면 아래 안내를 보거나 해당 ZIP을 풀면 됩니다.
 
-> `$afterbloom-paper-diorama`로 강가의 빵집 한 채를 그려 주세요. 마을 전체를 보는 배율에서도 화덕과 물품 반입구가 보이게 해 주세요.
+| 안내 | 오프라인으로 해 볼 일 | 개별 ZIP |
+| --- | --- | --- |
+| [아트와 모델](skills/afterbloom-paper-art/README.md) | 집의 레이어를 편집하고 색상, 노멀, 발광 맵을 맞춥니다. | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-art.zip) |
+| [지형과 렌더링](skills/afterbloom-paper-terrain/README.md) | 연속된 강둑, 같은 좌표에 맞춘 이미지 다섯 장, 셰이더 다섯 개를 살펴봅니다. | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-terrain.zip) |
+| [UI와 상호작용](skills/afterbloom-paper-ui/README.md) | 비트맵 글자 간격, 도구 선택 상태, 시계 애니메이션의 방향 전환을 확인합니다. | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-ui.zip) |
+| [건설 과정](skills/afterbloom-paper-construction/README.md) | 부지를 검사하고 끊긴 길의 원인을 찾아 편집을 되돌립니다. | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-construction.zip) |
+| [음악 제작](skills/afterbloom-paper-music/README.md) | 창작 루프의 제작 요청서와 크로스페이드 계획을 작성합니다. 텍스트만 제공합니다. | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-music.zip) |
 
-Codex 없이도 예제를 실행할 수 있습니다. Python 3.10 이상과 Godot 4.8을 준비하고 압축을 푼 스킬 폴더에서 실행하세요. **M**은 주민과 차량, **L**은 조명, **1~5**는 시대 전환, **스페이스**는 일시 정지입니다.
+[ZIP 7개의 체크섬](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/SHA256SUMS) / [v1.2.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
 
-```sh
-python3 -B scripts/reproduce.py
-python3 -B scripts/reproduce.py --out ../paper-view --test --view
-```
+## Codex에 설치하기
 
-PNG 120개와 편집용 원본 41개를 다시 만들려면 Lua를 지원하는 Aseprite와 Pillow도 필요합니다. 출력 폴더는 새 이름으로 지정합니다. 검증에는 Aseprite 1.3.18.6-dev와 Pillow 12.1.0을 썼습니다.
+`skills/`에서 필요한 폴더를 골라 개인용 `~/.agents/skills/` 또는 프로젝트의 `.agents/skills/`로 복사하세요. 개별 ZIP은 압축을 풀면 스킬 폴더가 바로 나옵니다. 각 스킬 폴더 바로 아래에 `SKILL.md`가 있어야 합니다. 이미 `~/.codex/skills/`를 읽는 환경이라면 그 위치를 사용하고 중복 설치는 피하세요. 새 세션을 시작해 다음과 같이 요청해 보세요.
 
-```sh
-python3 -B scripts/reproduce.py --out ../paper-proof --rebuild --lint --test --capture
-```
+> `$afterbloom-paper-art`로 2 × 2칸 부지에 들어갈 빵집을 그려 주세요. 2배 확대에서 정문이 잘 보이고 밤에 어느 창문에 빛이 들어올지 표시해 주세요.
 
-[미술 지침](skills/afterbloom-paper-diorama/references/taste.ko.md) · [소재 제작](skills/afterbloom-paper-diorama/references/making.ko.md) · [렌더링](skills/afterbloom-paper-diorama/references/rendering.ko.md) · [애니메이션](skills/afterbloom-paper-diorama/references/motion.ko.md) · [조작과 검토](skills/afterbloom-paper-diorama/references/play.ko.md) · [재현 절차](skills/afterbloom-paper-diorama/references/reproduction.ko.md)
+저장소 첫 화면은 네 언어로 제공됩니다. 다섯 가지 새 스킬의 상세 안내와 게임 UI는 영어입니다. 설치 없이 Markdown으로 읽어도 됩니다.
 
-## [2D 지형 지도](skills/afterbloom-paper-diorama/references/terrain.ko.md)
+## 클릭 한 번이 화면에 반영되는 과정
 
-모든 언어판에 지형 엔진이 들어 있습니다. 공통 데이터를 한 번 받거나 압축을 푼 스킬 폴더에서 다음 명령을 실행하세요. 편집용 원본은 선택 사항입니다.
+도구를 고르면 포인터 위치가 격자 좌표로 바뀝니다. 보드가 부지 전체를 검사하고 연결된 도로를 갱신한 뒤 렌더러가 모델, 그림자, 조명, 수면 반사를 다시 그립니다. 같은 위치의 [미리 보기](examples/PaperTown/proof/placement.png), [배치 직후](examples/PaperTown/proof/placed.png), [실행 취소 후](examples/PaperTown/proof/undo.png)를 비교해 보세요.
 
-[공통 지형 데이터 · 413 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Data.zip) · [편집용 지형 원본 · 239 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Art.zip)
+[아트 다시 만들기](examples/PaperTown/BUILD.md) / [파일별 출처](examples/PaperTown/SOURCES.md) / [변경 내역](CHANGELOG.md)
 
-```sh
-python3 -B scripts/terrain.py --out ../atlas --download --view
-```
+## 배포 파일 만들기와 검증
 
-기존 강변 예제는 고정 시점입니다. 별도의 지형 뷰어에서는 네 방향으로 돌려 볼 수 있습니다. 좌우 방향키로 장소를 바꿉니다. 왼쪽 드래그로 이동하고 오른쪽 클릭으로 90도 회전합니다. Alt와 오른쪽 클릭은 역회전이며 가운데 버튼 드래그도 가능합니다. 휠은 1~4배, Home은 중심 복귀, L은 빛, W는 겨울, 스페이스는 정지입니다. 클릭하면 칸을 확인하거나 물결을 만들 수 있습니다.
-
-## [Tidepost — 북쪽 모래톱](examples/Tidepost/README.ko.md)
-
-[Tidepost와 오프라인 비교 도구 다운로드](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/latest/download/Tidepost.zip). 압축을 풀고 `comparison/index.html`을 열면 두 장면을 같은 배율로 비교할 수 있습니다.
-
-독립된 에이전트가 이 스킬로 섬과 등대, 부두, 외륜선을 그렸습니다. 집, 나무, 주민 보행 동작과 렌더링 도구는 스킬에 포함된 것을 사용했습니다. 고정 카메라로 왕복 16초를 담았으며 편집 가능한 원본 19개를 제공합니다. 다음 명령은 저장소 최상위 폴더에서 실행하세요.
-
-```sh
-godot --headless --path examples/Tidepost/godot --import
-godot --path examples/Tidepost/godot
-```
-
-## 4개 언어판 빌드
-
-Python 표준 라이브러리만으로 `dist/`에 언어별 스킬 ZIP 네 개, Tidepost.zip과 SHA-256 체크섬을 만듭니다. 스킬 지침과 제작 안내서, 표시 이름은 번역했으며 코드와 콘솔 메시지, 그림은 공통입니다.
+저장소의 최상위 폴더에서 Python 3.10 이상으로 실행하세요. 패키지 생성과 검증에는 표준 라이브러리만 사용합니다.
 
 ```sh
 python3 -B tools/package.py
+python3 -B tools/check_packages.py dist --legacy
 ```
+
+Linux에서 편집 가능한 원본 14개와 이미지 28장을 재생성했고 헤드리스 검사 283개를 통과했습니다. 같은 소프트웨어 Vulkan 드라이버에서 캡처한 11장이 바이트 단위로 일치했습니다. 실제 GPU 성능과 Aseprite 앱은 검증하지 않았습니다. [검증 절차와 한계](docs/verification.md)
+
+## 이미 v1.1.0을 사용하고 있다면
+
+기존 `afterbloom-paper-diorama`를 그대로 사용하세요. 기존 네 언어 버전은 ID가 같으므로 하나만 설치합니다. 원래의 강둑 예제, 지형 아틀라스, Tidepost는 Godot 4.8용입니다. 별도 Terrain-Data 파일은 지형 아틀라스에만 필요합니다. Terrain-Art는 선택 사항입니다.
+
+[기존 한국어 ZIP](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/afterbloom-paper-diorama-ko.zip) / [지형 아틀라스](skills/afterbloom-paper-diorama/references/terrain.ko.md) / [Tidepost](examples/Tidepost/README.ko.md) / [차량과 보행자](preview/study.mp4)
+
+강둑 아트, 아틀라스 기법, 집 모델, 셰이더는 기존 제작 방식에서 가져왔습니다. Paper Town은 독립적인 규칙을 적용한 작은 건설 퍼즐입니다. 본편 시뮬레이션, 비공개 지도, 사운드트랙과 신규 프로토타입은 포함하지 않습니다. [명시된 코드는 MIT](docs/verification.md#licenses), 선택된 아트와 영상은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)을 따릅니다. Banana / Afterbloom Project를 표기하고 변경 사항을 밝혀 주세요.

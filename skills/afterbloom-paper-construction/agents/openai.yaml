@@ -1,0 +1,4 @@
+interface:
+  display_name: "Afterbloom / Construction workflow"
+  short_description: "Validate lots, connect roads and undo an edit"
+  default_prompt: "Use $afterbloom-paper-construction to explain the diagonal road case and write a regression check."

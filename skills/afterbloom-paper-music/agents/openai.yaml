@@ -1,0 +1,4 @@
+interface:
+  display_name: "Afterbloom / Music production guide"
+  short_description: "Plan original loops and smooth context changes"
+  default_prompt: "Use $afterbloom-paper-music to write an original instrumental brief for a quiet harbour and its evening variant."

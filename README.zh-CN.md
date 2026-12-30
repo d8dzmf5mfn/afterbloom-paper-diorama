@@ -1,65 +1,71 @@
-[English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **简体中文**
+[English](README.md) / [日本語](README.ja.md) / [한국어](README.ko.md) / **简体中文**
 
-# Afterbloom 纸上微缩世界
+# Afterbloom Paper Diorama
 
-这是一套用 Godot 制作 2:1 等距像素场景的 Codex 技能。先用 Aseprite Lua 和 96 色调色板绘制素材，再让树叶、水面、投影、车辆和居民动起来。
+用 Godot 搭一座等距像素小镇。从画一间小屋、沿草地铺出河岸，到连通街道、点亮夜里的窗户，五个独立技能把每一步都做成了可以动手试的例子。
 
-**[下载技能 · 简体中文](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/latest/download/afterbloom-paper-diorama-zh-CN.zip)**　[观看渡船往返](examples/Tidepost/proof/Tidepost.mp4)　[观看车辆与居民动画](preview/study.mp4)
+**[下载技能合集](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/Afterbloom-Paper-Kit.zip)**　/　[看 19 秒实机演示](examples/PaperTown/proof/PaperTown.mp4)　/　[浏览五个技能合集](docs/kit/README.md)　/　[查找 v1.1.0 经典版](docs/classic/README.md)
 
-![Tidepost — 北岬渡口](examples/Tidepost/proof/dusk.png)
+![夕阳下的 Paper Town，五座临溪小屋沿路连向广场](examples/PaperTown/proof/dusk.png)
 
-| [白天](examples/Tidepost/proof/day.png) | [夜晚](examples/Tidepost/proof/night.png) |
+## 先玩一局 Paper Town
+
+在 **Godot 4.7.2** 中用 Forward+ 打开 `examples/PaperTown/godot/project.godot`，按 **F5**。贴图已备齐，可以离线游玩，无需智能体、插件或额外资源包。也可以在仓库或合集根目录运行以下命令。
+
+```sh
+godot --headless --path examples/PaperTown/godot --import
+godot --path examples/PaperTown/godot
+```
+
+选 **Cottage** 建两间新屋，再选 **Road**，用最多十格路把五间屋子接到金色广场。只有共用一条边才算连通。按 **G** 查看屋顶下的道路，**Z** 撤销，**L** 切换光照。[看看前四格路的效果](examples/PaperTown/proof/route.png)，或[查看完整操作说明](examples/PaperTown/README.md)。
+
+| 动工前的白天 | 街道连通后的夜晚 |
 | --- | --- |
-| ![白天](examples/Tidepost/proof/day.png) | ![夜晚](examples/Tidepost/proof/night.png) |
+| ![动工前的白天](examples/PaperTown/proof/start.png) | ![街道连通后的夜晚](examples/PaperTown/proof/night.png) |
 
-## 使用方法
+## 按需选择技能
 
-解压所选语言的 ZIP，将整个 `afterbloom-paper-diorama` 文件夹放进 `~/.codex/skills/`，再开启新会话。四个版本共用同一个技能 ID，安装其中一个即可。
+**全部下载**可选 [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/Afterbloom-Paper-Kit.zip)，内含五个独立技能文件夹和一份 Paper Town。**只想试玩**可选 [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/PaperTown.zip)。**专注一个主题**可直接阅读下面的指南，或解压对应的独立包。
 
-> 使用 `$afterbloom-paper-diorama` 画一间河边面包店。在俯瞰小镇的倍率下，也要让人看得出烤炉和卸货口在哪里。
+| 指南 | 可以离线练习的内容 | 独立压缩包 |
+| --- | --- | --- |
+| [美术与模型](skills/afterbloom-paper-art/README.md) | 编辑分层小屋，对齐色彩、法线和发光贴图。 | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-art.zip) |
+| [地形与渲染](skills/afterbloom-paper-terrain/README.md) | 拆解连续河岸、五张配套贴图和五个着色器。 | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-terrain.zip) |
+| [界面与交互](skills/afterbloom-paper-ui/README.md) | 检查像素字距、工具栏状态和时钟的反向动画。 | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-ui.zip) |
+| [建造流程](skills/afterbloom-paper-construction/README.md) | 验证占地、排查断路、撤销编辑。 | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-construction.zip) |
+| [音乐制作](skills/afterbloom-paper-music/README.md) | 编写原创循环音乐需求和交叉淡化方案。仅含文字。 | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-music.zip) |
 
-无需 Codex 也能运行示例。准备好 Python 3.10 或以上版本和 Godot 4.8，在解压后的技能目录中执行以下命令。按 **M** 显示居民和车辆，按 **L** 切换光照，按 **1–5** 切换时代，按**空格**暂停。
+[核对七个压缩包的校验值](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/SHA256SUMS) / [v1.2.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
 
-```sh
-python3 -B scripts/reproduce.py
-python3 -B scripts/reproduce.py --out ../paper-view --test --view
-```
+## 安装到 Codex
 
-如需从源码重新生成 120 张 PNG 和 41 份可编辑原稿，还需支持 Lua 的 Aseprite 和 Pillow。每次指定新的输出目录。验证时使用了 Aseprite 1.3.18.6-dev 和 Pillow 12.1.0。
+从 `skills/` 里选择需要的文件夹，复制到个人目录 `~/.agents/skills/` 或项目的 `.agents/skills/`。单独下载时，解压后第一层就是技能文件夹。请保留名称，确保其下直接包含 `SKILL.md`。如果工具已读取 `~/.codex/skills/`，也可以沿用原目录，避免重复安装。开启新会话后试试这句话。
 
-```sh
-python3 -B scripts/reproduce.py --out ../paper-proof --rebuild --lint --test --capture
-```
+> 使用 `$afterbloom-paper-art` 为 2 × 2 的地块设计一间面包店。在 2 倍缩放下能看清正门，并标出夜晚亮灯的窗户。
 
-[美术规范](skills/afterbloom-paper-diorama/references/taste.zh-CN.md) · [素材制作](skills/afterbloom-paper-diorama/references/making.zh-CN.md) · [渲染流程](skills/afterbloom-paper-diorama/references/rendering.zh-CN.md) · [动画](skills/afterbloom-paper-diorama/references/motion.zh-CN.md) · [交互与验收](skills/afterbloom-paper-diorama/references/play.zh-CN.md) · [复现步骤](skills/afterbloom-paper-diorama/references/reproduction.zh-CN.md)
+仓库首页提供四种语言，五个新技能的详细指南和游戏界面使用英文。也可以直接阅读 Markdown，无需安装。
 
-## [2D 地形图集](skills/afterbloom-paper-diorama/references/terrain.zh-CN.md)
+## 点下鼠标后，画面如何更新
 
-四个语言包均包含地形引擎。共用的运行数据只需下载一次，也可以在解压后的技能文件夹中执行下方命令。可编辑原稿按需下载。
+工具栏确定当前工具，程序将鼠标位置换算为格子，棋盘检查整块占地并更新连通关系，渲染器随之刷新模型、投影、灯光和倒影。可以对照同一位置的[预览](examples/PaperTown/proof/placement.png)、[放置](examples/PaperTown/proof/placed.png)和[撤销](examples/PaperTown/proof/undo.png)。
 
-[共用地形数据 · 413 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Data.zip) · [可编辑地形原稿 · 239 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Art.zip)
+[重建美术资源](examples/PaperTown/BUILD.md) / [逐项查看来源](examples/PaperTown/SOURCES.md) / [更新内容](CHANGELOG.md)
 
-```sh
-python3 -B scripts/terrain.py --out ../atlas --download --view
-```
+## 本地打包与校验
 
-原河岸示例使用固定视角。独立地形查看器支持四方向旋转。 左右方向键切换地点。左键拖动平移，右键单击旋转 90°，Alt 加右键反向旋转，也可按住中键拖动。滚轮缩放 1–4 倍，Home 回到中心，L 切换光照，W 切换冬季，空格暂停。点击可查看格子坐标或在开放水面激起涟漪。
-
-## [Tidepost — 北岬渡口](examples/Tidepost/README.zh-CN.md)
-
-[下载 Tidepost 和离线对比工具](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/latest/download/Tidepost.zip)。解压后打开 `comparison/index.html`，即可按相同倍率对比两幅场景。
-
-独立智能体使用这套技能绘制了岛屿、灯塔、码头和明轮渡船。房屋、树木、居民步行动画和渲染工具来自技能包。固定视角下，渡船往返一趟需要 16 秒。示例附有 19 份可编辑原稿。在仓库根目录执行以下命令即可运行。
-
-```sh
-godot --headless --path examples/Tidepost/godot --import
-godot --path examples/Tidepost/godot
-```
-
-## 构建四种语言的发行包
-
-只用 Python 标准库就能在 `dist/` 中生成四份技能 ZIP、Tidepost.zip 和对应的 SHA-256 校验值。技能指令、制作指南和显示名称均已本地化。代码、控制台消息和图像由四个版本共用。
+在仓库根目录使用 Python 3.10 或更新版本运行以下命令。打包和校验仅需标准库。
 
 ```sh
 python3 -B tools/package.py
+python3 -B tools/check_packages.py dist --legacy
 ```
+
+Linux 参考测试重建了 14 个可编辑原稿和 28 张运行时贴图，283 项无窗口检查全部通过。在相同的软件 Vulkan 驱动上，11 张实机截图逐字节一致。尚未测试硬件性能和原生 Aseprite。 [测试步骤与局限](docs/verification.md)
+
+## 已经在用 v1.1.0？
+
+保留已有的 `afterbloom-paper-diorama` 即可。旧版四种语言共用一个 ID，只安装其中一种。原有河岸示例、地形图集和 Tidepost 面向 Godot 4.8。仅地形图集需要单独的 Terrain-Data，Terrain-Art 可选。
+
+[经典版简体中文 ZIP](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/afterbloom-paper-diorama-zh-CN.zip) / [地形图集](skills/afterbloom-paper-diorama/references/terrain.zh-CN.md) / [Tidepost](examples/Tidepost/README.zh-CN.md) / [车辆与行人](preview/study.mp4)
+
+河岸美术、图集技法、小屋模型和着色器沿用经典工作流。Paper Town 新增了独立设计的建造谜题，不含正式游戏模拟、私人地图、原声或新版原型。[列明的代码采用 MIT 许可](docs/verification.md#licenses)，指定美术和媒体采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。请署名 Banana / Afterbloom Project，并说明所做的修改。

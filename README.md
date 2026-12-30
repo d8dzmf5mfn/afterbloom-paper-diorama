@@ -1,65 +1,71 @@
-**English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md)
+**English** / [日本語](README.ja.md) / [한국어](README.ko.md) / [简体中文](README.zh-CN.md)
 
 # Afterbloom Paper Diorama
 
-A Codex skill for building 2:1 isometric pixel scenes in Godot. Draw with a 96-colour palette in Aseprite Lua, then bring the scene to life with moving leaves, water, cast shadows, vehicles and residents.
+Build a tiny isometric town in Godot. Start with a cottage, trace a river through the grass, then lay a road and watch the windows light up at dusk. Five independent skills take you from the first pixel to a playable scene.
 
-**[Download the skill · English](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/latest/download/afterbloom-paper-diorama-en.zip)**　[Watch the ferry crossing](examples/Tidepost/proof/Tidepost.mp4)　[Watch the vehicle and NPC study](preview/study.mp4)
+**[Download the kit](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/Afterbloom-Paper-Kit.zip)**　/　[Watch 19 seconds of play](examples/PaperTown/proof/PaperTown.mp4)　/　[Explore the five-skill kit](docs/kit/README.md)　/　[Find the original v1.1.0 edition](docs/classic/README.md)
 
-![Tidepost — North Spit](examples/Tidepost/proof/dusk.png)
+![Paper Town at dusk with five cottages linked to a central plaza beside the stream](examples/PaperTown/proof/dusk.png)
 
-| [Day](examples/Tidepost/proof/day.png) | [Night](examples/Tidepost/proof/night.png) |
+## Play Paper Town
+
+Open `examples/PaperTown/godot/project.godot` in **Godot 4.7.2** with Forward+ and press **F5**. The textures are included. Play offline without an agent, plugins or extra packs. From the repository or kit root, you can also run these commands.
+
+```sh
+godot --headless --path examples/PaperTown/godot --import
+godot --path examples/PaperTown/godot
+```
+
+Select **Cottage** and place two homes beside the stream. Choose **Road** to link all five homes to the gold plaza with at most ten tiles. Diagonals do not count. **G** reveals the route beneath the roofs, **Z** undoes an edit and **L** changes the light. [See the first four road tiles](examples/PaperTown/proof/route.png) or [open the controls](examples/PaperTown/README.md).
+
+| Daylight before building | Lamplight after the last road |
 | --- | --- |
-| ![Day](examples/Tidepost/proof/day.png) | ![Night](examples/Tidepost/proof/night.png) |
+| ![Daylight before building](examples/PaperTown/proof/start.png) | ![Lamplight after the last road](examples/PaperTown/proof/night.png) |
 
-## Use the skill
+## Choose your workshop
 
-Unzip one language edition. Place the entire `afterbloom-paper-diorama` folder under `~/.codex/skills/` and start a new session. All four editions use the same skill ID, so install one at a time.
+**All five** — [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/Afterbloom-Paper-Kit.zip) includes five independent skill folders and one copy of Paper Town. **Just play** — choose [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/PaperTown.zip). **One topic** — open a guide below or extract its standalone ZIP.
 
-> Use `$afterbloom-paper-diorama` to draw one riverside bakery. Show how a player can find the oven and delivery entrance at town zoom.
+| Guide | What you can try offline | Individual ZIP |
+| --- | --- | --- |
+| [Art and models](skills/afterbloom-paper-art/README.md) | Edit a layered cottage and align its colour, normal and glow maps. | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-art.zip) |
+| [Terrain and rendering](skills/afterbloom-paper-terrain/README.md) | Inspect a continuous bank, five registered surfaces and five shaders. | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-terrain.zip) |
+| [UI and interaction](skills/afterbloom-paper-ui/README.md) | Read the bitmap tray, inspect glyph spacing and reverse a clock animation. | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-ui.zip) |
+| [Construction workflow](skills/afterbloom-paper-construction/README.md) | Test a blocked site, diagnose a missing link and restore a road. | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-construction.zip) |
+| [Music production](skills/afterbloom-paper-music/README.md) | Write an original loop brief and plan a crossfade. Text only. | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-music.zip) |
 
-To try the demo without Codex, run these commands inside the extracted skill folder. Use Python 3.10+ and Godot 4.8. Press **M** for residents and vehicles, **L** for lighting, **1–5** for eras and **Space** to pause.
+[Verify the seven ZIPs](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/SHA256SUMS) / [v1.2.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
 
-```sh
-python3 -B scripts/reproduce.py
-python3 -B scripts/reproduce.py --out ../paper-view --test --view
-```
+## Install in Codex
 
-To rebuild 120 PNGs and 41 editable masters from source, add Aseprite with Lua and Pillow. Use a fresh output directory. The reference build used Aseprite 1.3.18.6-dev and Pillow 12.1.0.
+Copy the folders you want from `skills/` into `~/.agents/skills/` for yourself or `.agents/skills/` in a project. A single ZIP contains the skill folder directly. Keep `SKILL.md` immediately inside its named folder. If your host already reads `~/.codex/skills/`, use that location once. Start a new session.
 
-```sh
-python3 -B scripts/reproduce.py --out ../paper-proof --rebuild --lint --test --capture
-```
+> Use `$afterbloom-paper-art` to sketch a bakery for a 2 × 2 lot. Keep the front door readable at 2× and show which windows should glow at night.
 
-[Art direction](skills/afterbloom-paper-diorama/references/taste.md) · [Making assets](skills/afterbloom-paper-diorama/references/making.md) · [Rendering](skills/afterbloom-paper-diorama/references/rendering.md) · [Animation](skills/afterbloom-paper-diorama/references/motion.md) · [Play and review](skills/afterbloom-paper-diorama/references/play.md) · [Reproduction](skills/afterbloom-paper-diorama/references/reproduction.md)
+The four repository introductions cover the same choices. The five new guides and game UI use English. You can read any workshop as ordinary Markdown.
 
-## [2D Terrain Atlas](skills/afterbloom-paper-diorama/references/terrain.md)
+## How one click reaches the screen
 
-Each language ZIP includes the terrain engine. Download the shared runtime pack once, or use the command below from the extracted skill. The editable art pack is optional.
+The tray selects a tool. The host turns the pointer into a grid cell. The board checks the complete footprint and updates the connected streets. The renderer refreshes models, shadows, lamps and reflections. Trace one edit from [preview](examples/PaperTown/proof/placement.png) to [placement](examples/PaperTown/proof/placed.png) and [undo](examples/PaperTown/proof/undo.png).
 
-[Shared terrain data · 413 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Data.zip) · [Editable terrain art · 239 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Art.zip)
+[Rebuild the art](examples/PaperTown/BUILD.md) / [Trace every source](examples/PaperTown/SOURCES.md) / [What changed](CHANGELOG.md)
 
-```sh
-python3 -B scripts/terrain.py --out ../atlas --download --view
-```
+## Build and check the downloads
 
-The camera in the original bank study is fixed. The separate terrain viewer supports all four directions. Left and right arrows change sites. Drag with the left mouse button to pan. Right-click to turn 90°, Alt + right-click to turn back, or drag with the middle button. Scroll for 1–4× zoom. Home recentres, L changes the light, W switches winter and Space pauses. Click to inspect a cell or disturb open water.
-
-## [Tidepost — North Spit](examples/Tidepost/README.md)
-
-[Download Tidepost and the offline comparison](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/latest/download/Tidepost.zip). After extracting the ZIP, open `comparison/index.html` to compare both scenes at the same scale.
-
-An independent agent used this skill to build the harbour above. It drew the island, lighthouse, piers and paddle ferry, and reused the cottages, trees, walk cycle and rendering tools. The 16-second crossing and return use a fixed camera. The example includes 19 editable masters. Run from the repository root.
-
-```sh
-godot --headless --path examples/Tidepost/godot --import
-godot --path examples/Tidepost/godot
-```
-
-## Build the four language editions
-
-The Python standard library is sufficient. The four skill ZIPs, Tidepost.zip and their SHA-256 checksums appear in `dist/`. The instructions, guides and skill labels are localized. Code, console messages and artwork are shared.
+Use Python 3.10+ from the repository root. Packaging and archive checks use only the standard library.
 
 ```sh
 python3 -B tools/package.py
+python3 -B tools/check_packages.py dist --legacy
 ```
+
+Paper Town’s Linux reference run reproduced 14 editable masters and 28 runtime sheets, passed 283 headless checks and matched 11 native frames on the same software Vulkan driver. Hardware performance and native Aseprite remain unverified. [Test instructions and limits](docs/verification.md)
+
+## Already using v1.1.0?
+
+Keep your existing `afterbloom-paper-diorama` installation. The four legacy languages share one ID. Use one edition at a time. The original bank, Terrain Atlas and Tidepost target Godot 4.8. Only the Atlas needs the separate Terrain-Data archive. Terrain-Art is optional.
+
+[Classic English ZIP](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/afterbloom-paper-diorama-en.zip) / [Terrain Atlas](skills/afterbloom-paper-diorama/references/terrain.md) / [Tidepost](examples/Tidepost/README.md) / [Vehicles and walkers](preview/study.mp4)
+
+The bank artwork, Atlas techniques, cottage models and shader programs come from the classic workflow. Paper Town adds a small construction puzzle with original rules. It includes no production simulation, private maps, soundtrack or newer prototype. [MIT for the listed code](docs/verification.md#licenses) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the selected art and media. Credit Banana / Afterbloom Project and describe changes.

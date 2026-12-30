@@ -1,0 +1,4 @@
+interface:
+  display_name: "Afterbloom / Terrain and rendering"
+  short_description: "Align a meadow, its river masks and five shader passes"
+  default_prompt: "Use $afterbloom-paper-terrain to diagnose a pale stripe along the supplied stream at 2×."

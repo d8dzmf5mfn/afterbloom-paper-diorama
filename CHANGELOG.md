@@ -1,0 +1,21 @@
+# Afterbloom Paper Diorama v1.2.0
+
+The seven downloadable archives and their checksums are versioned repository files under downloads/v1.2.0/. GitHub Release assets are separate.
+
+[All five skills and Paper Town](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/Afterbloom-Paper-Kit.zip) / [Paper Town only](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/PaperTown.zip) / [Checksums](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/SHA256SUMS)
+
+## Documentation and packaging
+
+- Choose any of five independently named skills or get all five and one runnable Paper Town project in a single ZIP. Each skill has its own landing page, agent instructions, metadata and local references.
+- Follow the repository entry pages in English, Japanese, Korean or Simplified Chinese. The five new skill guides and Paper Town use English.
+- Build an offline download index and validate archive hashes, internal links, skill IDs and the standalone versus combined contents using Python’s standard library.
+
+## Playable example compared with v1.1.0
+
+- Place and remove cottages and roads, check blocked footprints, undo edits and trace connected streets beneath roofs. Press L to inspect the same board at dusk and night.
+- Explore a neutral bitmap tray, registered plant details, editable masters, a portable rebuild and a silent input replay. The existing bank, Terrain Atlas, grid, cottage designs and five shader programs supply the visual foundation.
+
+The [classic edition](docs/classic/README.md) retains its ID, language ZIPs, Tidepost and two shared pack references. Large Atlas downloads remain separate. No soundtrack, original game simulation or private world data is included.
+
+
+[Software licenses and artwork attribution](docs/verification.md#licenses)

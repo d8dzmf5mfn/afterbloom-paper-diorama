@@ -1,4 +1,4 @@
-"""Make the four skill ZIPs and the Tidepost example using only the Python standard library."""
+"""Build the classic ZIPs, then the optional skill kit. Python 3.10+ standard library."""
 from hashlib import sha256
 from pathlib import Path
 import re
@@ -127,4 +127,6 @@ def build():
 
 
 if __name__ == "__main__":
+    import paper_kit
     build()
+    paper_kit.build(OUTPUT)

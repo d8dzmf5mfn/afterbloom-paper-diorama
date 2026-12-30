@@ -1,65 +1,71 @@
-[English](README.md) · **日本語** · [한국어](README.ko.md) · [简体中文](README.zh-CN.md)
+[English](README.md) / **日本語** / [한국어](README.ko.md) / [简体中文](README.zh-CN.md)
 
-# Afterbloom ペーパージオラマ
+# Afterbloom Paper Diorama
 
-Godot で 2:1 のアイソメトリックなドット絵を作る Codex スキルです。Aseprite の Lua と96色のパレットで描き、木の葉や水面、影、乗り物、住民に動きを加えます。
+Godot で小さな等角投影の町を作ってみましょう。家を描き、草地に川を通し、道をつなぐと、夕暮れには窓に明かりがともります。5 つのスキルを使って、絵作りから操作できるシーンまでを順に試せます。
 
-**[スキルをダウンロード · 日本語](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/latest/download/afterbloom-paper-diorama-ja.zip)**　[渡し船の映像](examples/Tidepost/proof/Tidepost.mp4)　[乗り物と住民の動き](preview/study.mp4)
+**[キットをダウンロード](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/Afterbloom-Paper-Kit.zip)**　/　[19 秒のプレイ動画](examples/PaperTown/proof/PaperTown.mp4)　/　[5 つのスキルを見る](docs/kit/README.md)　/　[従来の v1.1.0 版](docs/classic/README.md)
 
-![Tidepost — 北の砂嘴](examples/Tidepost/proof/dusk.png)
+![夕暮れの Paper Town。川沿いの 5 軒の家が広場につながる様子](examples/PaperTown/proof/dusk.png)
 
-| [昼](examples/Tidepost/proof/day.png) | [夜](examples/Tidepost/proof/night.png) |
+## Paper Town を遊ぶ
+
+**Godot 4.7.2** の Forward+ で `examples/PaperTown/godot/project.godot` を開き、**F5** を押します。テクスチャは同梱されているので、エージェントやプラグイン、追加パックなしでオフラインで遊べます。リポジトリまたはキットのルートから次のコマンドでも起動できます。
+
+```sh
+godot --headless --path examples/PaperTown/godot --import
+godot --path examples/PaperTown/godot
+```
+
+**Cottage** で 2 軒の家を建て、**Road** で 10 マス以内の道を敷いて、5 軒すべてを金色の広場につなぎます。斜めに接するだけではつながりません。**G** で屋根の下の道を表示し、**Z** で取り消し、**L** で光を切り替えます。[最初の 4 マスの例](examples/PaperTown/proof/route.png)と[操作ガイド](examples/PaperTown/README.md)もご覧ください。
+
+| 建設前の昼景 | 道がつながった後の夜景 |
 | --- | --- |
-| ![昼](examples/Tidepost/proof/day.png) | ![夜](examples/Tidepost/proof/night.png) |
+| ![建設前の昼景](examples/PaperTown/proof/start.png) | ![道がつながった後の夜景](examples/PaperTown/proof/night.png) |
 
-## 使い方
+## テーマを選ぶ
 
-使いたい言語の ZIP を展開し、`afterbloom-paper-diorama` フォルダーごと `~/.codex/skills/` に入れ、新しいセッションを開きます。4言語ともスキル ID は共通なので、インストールするのは1言語だけにしてください。
+**一括**の [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/Afterbloom-Paper-Kit.zip) には、独立した 5 つのスキルフォルダーと Paper Town が 1 部入っています。**プレイのみ**なら [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/PaperTown.zip) を選びます。**テーマ別**に、次のガイドを読むか、個別の ZIP を展開することもできます。
 
-> `$afterbloom-paper-diorama` で川沿いのパン屋を1軒描いてください。街を見渡す倍率で、窯と搬入口の位置が分かるようにしてください。
+| ガイド | オフラインでできること | 個別 ZIP |
+| --- | --- | --- |
+| [アートとモデル](skills/afterbloom-paper-art/README.md) | 家のレイヤーを編集し、色、法線、発光の画像を合わせます。 | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-art.zip) |
+| [地形と描画](skills/afterbloom-paper-terrain/README.md) | 連続した川岸、対応する 5 枚の画像と 5 つのシェーダーを調べます。 | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-terrain.zip) |
+| [UI と操作感](skills/afterbloom-paper-ui/README.md) | ビットマップ文字の間隔、ツールの状態、時計の逆再生を確認します。 | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-ui.zip) |
+| [建設の手順](skills/afterbloom-paper-construction/README.md) | 敷地を判定し、道がつながらない原因を調べ、編集を取り消します。 | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-construction.zip) |
+| [音楽制作](skills/afterbloom-paper-music/README.md) | オリジナルのループ曲の依頼文とクロスフェードを設計します。文章のみです。 | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/afterbloom-paper-music.zip) |
 
-Codex がなくても試せます。Python 3.10 以上と Godot 4.8 を用意し、展開したスキルのフォルダーで実行します。**M** で住民と乗り物、**L** で光、**1〜5** で時代を切り替えます。**スペース** で一時停止します。
+[7 つの ZIP のチェックサム](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.2.0/SHA256SUMS) / [v1.2.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
 
-```sh
-python3 -B scripts/reproduce.py
-python3 -B scripts/reproduce.py --out ../paper-view --test --view
-```
+## Codex にインストールする
 
-PNG 120枚と編集用原稿41点を生成するには、Lua 対応の Aseprite と Pillow も必要です。出力先には新しいフォルダー名を指定します。検証には Aseprite 1.3.18.6-dev と Pillow 12.1.0 を使いました。
+`skills/` から必要なフォルダーを選び、個人用の `~/.agents/skills/` またはプロジェクト内の `.agents/skills/` にコピーします。個別 ZIP は展開直後のフォルダーをそのまま使います。各フォルダーの直下に `SKILL.md` があることを確認してください。すでに `~/.codex/skills/` を読み込む環境ではそちらを利用し、二重に配置しないでください。新しいセッションで次の依頼を試せます。
 
-```sh
-python3 -B scripts/reproduce.py --out ../paper-proof --rebuild --lint --test --capture
-```
+> `$afterbloom-paper-art` で 2 × 2 マスのパン屋を設計してください。2 倍表示で入口が見え、夜にどの窓が光るか分かるようにしてください。
 
-[美術指針](skills/afterbloom-paper-diorama/references/taste.ja.md) · [素材制作](skills/afterbloom-paper-diorama/references/making.ja.md) · [描画処理](skills/afterbloom-paper-diorama/references/rendering.ja.md) · [アニメーション](skills/afterbloom-paper-diorama/references/motion.ja.md) · [操作と講評](skills/afterbloom-paper-diorama/references/play.ja.md) · [再現手順](skills/afterbloom-paper-diorama/references/reproduction.ja.md)
+リポジトリの入口は 4 言語に対応しています。新しい 5 つのガイドとゲーム画面は英語です。インストールせずに Markdown として読むこともできます。
 
-## [2D 地形アトラス](skills/afterbloom-paper-diorama/references/terrain.ja.md)
+## クリックから描画まで
 
-全言語版に地形エンジンを収録しました。共通データを一度ダウンロードするか、展開したスキル内で次のコマンドを実行してください。編集用原稿は任意です。
+トレイでツールを選ぶと、ポインター位置がマスに変換されます。盤面が敷地全体と道の接続を判定し、描画側がモデル、影、明かり、水面の反射を更新します。同じ位置の[プレビュー](examples/PaperTown/proof/placement.png)、[配置後](examples/PaperTown/proof/placed.png)、[取り消し後](examples/PaperTown/proof/undo.png)を比較できます。
 
-[共通地形データ · 413 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Data.zip) · [編集用地形素材 · 239 MB](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Art.zip)
+[アートの再生成](examples/PaperTown/BUILD.md) / [ファイルの出典](examples/PaperTown/SOURCES.md) / [変更点](CHANGELOG.md)
 
-```sh
-python3 -B scripts/terrain.py --out ../atlas --download --view
-```
+## 配布ファイルの作成と検証
 
-従来の川辺の作例は固定視点です。地形ビューアは4方向に回転できます。 左右キーで場所を変更。左ドラッグで移動、右クリックで90度回転、Alt と右クリックで逆回転。中央ボタンのドラッグでも回転できます。ホイールで1〜4倍、Home で中央に戻り、L で光、W で冬、スペースで停止。クリックでマスを調べ、水面に波紋を出せます。
-
-## [Tidepost — 北の砂嘴](examples/Tidepost/README.ja.md)
-
-[Tidepost と比較ビューアをダウンロード](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/latest/download/Tidepost.zip)。展開後に `comparison/index.html` を開くと、二つの場面を同じ倍率で比べられます。
-
-別のエージェントがこのスキルを使い、島、灯台、桟橋、外輪船を描きました。家屋、木、住民の歩行、描画の仕組みは同梱のものです。固定カメラで船の往復を16秒間収めました。編集可能な原稿は19点です。次のコマンドはリポジトリのルートで実行します。
-
-```sh
-godot --headless --path examples/Tidepost/godot --import
-godot --path examples/Tidepost/godot
-```
-
-## 4言語の配布版を作る
-
-Python の標準ライブラリだけで、4言語のスキル ZIP、Tidepost.zip と SHA-256 チェックサムを `dist/` に出力します。スキルの説明、制作ガイド、表示名を翻訳しました。コード、コンソール出力、画像は各言語で共通です。
+リポジトリのルートで Python 3.10 以降を使います。パッケージの作成と検証には標準ライブラリのみを使います。
 
 ```sh
 python3 -B tools/package.py
+python3 -B tools/check_packages.py dist --legacy
 ```
+
+Linux で編集可能な原稿 14 点と画像 28 枚を再生成し、ヘッドレステスト 283 件が通りました。同じソフトウェア Vulkan ドライバーで撮影した 11 枚の画像がバイト単位で一致しました。実機 GPU の性能と Aseprite 本体は未検証です。 [検証手順と制約](docs/verification.md)
+
+## v1.1.0 をお使いの方へ
+
+既存の `afterbloom-paper-diorama` はそのまま使えます。従来の 4 言語版は ID が共通なので、1 つだけ導入してください。川岸の作例、地形アトラス、Tidepost は Godot 4.8 向けです。別配布の Terrain-Data は地形アトラスにのみ必要です。Terrain-Art は任意です。
+
+[従来の日本語版 ZIP](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/afterbloom-paper-diorama-ja.zip) / [地形アトラス](skills/afterbloom-paper-diorama/references/terrain.ja.md) / [Tidepost](examples/Tidepost/README.ja.md) / [車両と歩行者](preview/study.mp4)
+
+川岸の絵、アトラスの技法、家のモデル、シェーダーは従来の制作手法を受け継いでいます。Paper Town は独自ルールの小さな建設パズルです。本編のシミュレーション、非公開マップ、サウンドトラック、新しい試作版は含みません。[対象コードは MIT](docs/verification.md#licenses)、指定のアートと映像は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) です。Banana / Afterbloom Project のクレジットと変更内容を明記してください。

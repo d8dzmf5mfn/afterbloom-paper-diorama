@@ -1,0 +1,4 @@
+interface:
+  display_name: "Afterbloom / Art and models"
+  short_description: "Build readable cottages and align their lighting maps"
+  default_prompt: "Use $afterbloom-paper-art to plan a riverside bakery whose door and oven read at 2×."

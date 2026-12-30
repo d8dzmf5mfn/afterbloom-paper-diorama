@@ -1,0 +1,4 @@
+interface:
+  display_name: "Afterbloom / UI and interaction"
+  short_description: "Design a legible bitmap tray with reversible feedback"
+  default_prompt: "Use $afterbloom-paper-ui to audit the initial tray for tool selection and disabled Undo."
