@@ -4,6 +4,8 @@
 
 Build a tiny isometric town in Godot. Start with a cottage, trace a river through the grass, then lay a road and watch the windows light up at dusk. Eight independent skills take you from the first pixel to a playable scene.
 
+This takes a lot of my time, so if you like it, please leave a ⭐. I would be thankful for that.
+
 **[Download the kit](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/Afterbloom-Paper-Kit.zip)**　/　[Watch 19 seconds of play](examples/PaperTown/proof/PaperTown.mp4)　/　[Explore the eight-skill kit](docs/kit/README.md)　/　[Find the original v1.1.0 edition](docs/classic/README.md)
 
 ![Paper Town at dusk with five cottages linked to a central plaza beside the stream](examples/PaperTown/proof/dusk.png)
