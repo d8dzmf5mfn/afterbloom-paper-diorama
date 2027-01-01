@@ -4,6 +4,8 @@
 
 Godot에서 작은 아이소메트릭 마을을 만들어 보세요. 집 한 채를 그리고 풀밭에 물길을 낸 뒤 길을 이으면, 해 질 무렵 창문에 불이 켜집니다. 여덟 가지 독립 스킬로 첫 픽셀부터 직접 조작할 수 있는 장면까지 만들어 볼 수 있습니다.
 
+이 작업에는 시간이 많이 듭니다. 마음에 드시면 ⭐를 남겨 주시면 감사하겠습니다.
+
 **[통합 키트 다운로드](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/Afterbloom-Paper-Kit.zip)**　/　[19초 플레이 영상](examples/PaperTown/proof/PaperTown.mp4)　/　[스킬 여덟 개 둘러보기](docs/kit/README.md)　/　[기존 v1.1.0 버전](docs/classic/README.md)
 
 ![해 질 무렵 시냇가의 다섯 집이 중앙 광장으로 이어진 Paper Town](examples/PaperTown/proof/dusk.png)

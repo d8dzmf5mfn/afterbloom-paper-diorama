@@ -4,6 +4,8 @@
 
 Godot で小さな等角投影の町を作ってみましょう。家を描き、草地に川を通し、道をつなぐと、夕暮れには窓に明かりがともります。8 つのスキルを使って、絵作りから操作できるシーンまでを順に試せます。
 
+この制作にはかなりの時間がかかっています。気に入っていただけたら、⭐ を残していただけると嬉しいです。
+
 **[キットをダウンロード](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/Afterbloom-Paper-Kit.zip)**　/　[19 秒のプレイ動画](examples/PaperTown/proof/PaperTown.mp4)　/　[8 つのスキルを見る](docs/kit/README.md)　/　[従来の v1.1.0 版](docs/classic/README.md)
 
 ![夕暮れの Paper Town。川沿いの 5 軒の家が広場につながる様子](examples/PaperTown/proof/dusk.png)

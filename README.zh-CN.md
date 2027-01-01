@@ -4,6 +4,8 @@
 
 用 Godot 搭一座等距像素小镇。从画一间小屋、沿草地铺出河岸，到连通街道、点亮夜里的窗户，八个独立技能把每一步都做成了可以动手试的例子。
 
+这个项目花了我很多时间。如果你喜欢，请留下一颗 ⭐，我会很感谢。
+
 **[下载技能合集](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/Afterbloom-Paper-Kit.zip)**　/　[看 19 秒实机演示](examples/PaperTown/proof/PaperTown.mp4)　/　[浏览八个技能合集](docs/kit/README.md)　/　[查找 v1.1.0 经典版](docs/classic/README.md)
 
 ![夕阳下的 Paper Town，五座临溪小屋沿路连向广场](examples/PaperTown/proof/dusk.png)
