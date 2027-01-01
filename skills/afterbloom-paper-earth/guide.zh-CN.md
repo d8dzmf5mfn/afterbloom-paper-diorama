@@ -7,3 +7,5 @@
 在经典技能目录执行 `python3 -B scripts/terrain.py --out ../atlas --site alder --download --earth` 可从实时地图进入半球。只对 384 × 384 大西洋地图开放。添加标记时用同一组正反投影，排除海洋、天空和背面。坐标 (114,225) 与 (307,115) 可用于验证。[完整说明](README.md)
 
 加上 `--view --pin 114,225` 显示可点击的标记。按 W 切换水面高光，用 `--film` 录制并核对水面在动、岸线不动。
+
+许可范围见 [README 的许可说明](README.md#licenses)。

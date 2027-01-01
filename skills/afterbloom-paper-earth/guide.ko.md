@@ -7,3 +7,5 @@ Python 3.10 이상과 Godot 4.8에서 `python3 -B scripts/earth.py --out ../orbi
 기존 스킬 폴더에서 `python3 -B scripts/terrain.py --out ../atlas --site alder --download --earth`를 실행하면 실제 지형과 연결된다. 384 × 384 대서양만 지원한다. 지점을 추가할 때 같은 투영과 역투영을 쓰고 바다와 하늘, 뒷면은 제외한다. (114,225)와 (307,115)에서 확인한다. [상세 안내](README.md)
 
 `--view --pin 114,225`로 지점을 표시합니다. W로 물빛을 전환하고 `--film`으로 강변과 물결의 변화를 검사합니다.
+
+라이선스 범위는 [README의 라이선스 절](README.md#licenses)을 참고하세요.

@@ -56,4 +56,4 @@ Open [the local furniture gallery](../../skills/afterbloom-paper-furniture/galle
 
 ## Boundaries
 
-The workshops have distinct IDs and can coexist with one classic language edition. The Earth and furniture workshops include English instructions and Japanese, Korean and Simplified Chinese quick starts. Paper Town is still a separate fixed-view game. No game saves, soundtrack or private city simulation are included. The music guide contains text only. See [the existing license scopes and attribution](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/docs/verification.md#licenses).
+The workshops have distinct IDs and can coexist with one classic language edition. The Earth and furniture workshops include English instructions and Japanese, Korean and Simplified Chinese quick starts. Paper Town is still a separate fixed-view game. No game saves, soundtrack or private city simulation are included. The music guide contains text only. See [the license scopes and attribution](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/docs/verification.md#licenses).

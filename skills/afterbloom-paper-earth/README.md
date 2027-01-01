@@ -55,3 +55,41 @@ The compact model uses a 3200 × 1728 plate at one quarter the map's source reso
 ## Rebuild the compact inputs
 
 In a fresh full Atlas working folder, run `godot --headless --path godot --import` followed by `godot --path godot --script res://bake_earth.gd -- --site=alder --paused "--out=$PWD/compact"`. This writes the terrain, coast, water coverage and pick grid to a new directory. Copy those four files together into a working copy of the compact project. Use a display-capable renderer for the bake. The two study modes use different zoom limits to respect the available source resolution.
+
+
+## Licenses
+
+The MIT license applies to `agents/openai.yaml`, `scripts/earth.py`, `app/project.template` and the `.gd`, `.gdshader` and `.tscn` files in `app/`.
+
+The compact inputs `app/plate.png`, `app/coast.png`, `app/water.png` and `app/land.bin`, the derived `model/Atlantic.glb`, and the proof images in `proof/` are baked from or capture the classic Terrain Atlas. That Atlas uses the separately hosted v1.1.0 Terrain-Data pack. This repository does not state a license for that pack. These files are excluded from the MIT and CC BY 4.0 grants and keep their original terms.
+
+These grants cover only the specified release files. They grant no trademark rights and do not cover the private game, other prototypes, soundtrack, third-party work or unrelated files. Existing release archives retain their own terms. [Full scope and attribution](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/docs/verification.md#licenses).
+
+<details>
+<summary>Full MIT notice for the software listed above</summary>
+
+```text
+MIT License
+
+Copyright (c) 2026 Banana / Afterbloom Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+</details>

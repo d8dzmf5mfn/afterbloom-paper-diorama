@@ -22,7 +22,7 @@ Open `dist/README.md` for a local index. Share a skill as its entire ZIP. The Na
 
 `tools/paper_kit.py` lists the allowed module files. Each Paper Town copy must match the corresponding entry in Paper Town’s source inventory. If a mirror changes, check [its origin](../examples/PaperTown/SOURCES.md) before changing the asset or inventory. The kit’s README rewrites source links to point into its own folders. Every new ZIP uses sorted paths, a fixed timestamp and DEFLATE level 9. Archive bytes may vary between compressor versions. Compare decoded assets and file manifests when changing toolchains.
 
-The [v1.4.0 tracked download checksum file](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/SHA256SUMS) is the same ten-entry list as `dist/Paper-Kit.sha256`. Save it as `Paper-Kit.sha256` to run the checker below. In a source build, `dist/SHA256SUMS` remains the separate legacy list.
+The [v1.4.0 tracked download checksum file](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/SHA256SUMS) lists the published v1.4.0 archives. Those archives are unchanged. A rebuild from the current source tree includes later license notices and will not match that published list. Save the published file as `Paper-Kit.sha256` to check the tracked downloads. In a source build, `dist/SHA256SUMS` remains the separate legacy list.
 
 ## Check without a checkout
 
@@ -80,16 +80,16 @@ The new archives include English instructions and selected 2D technical samples.
 
 ## Licenses
 
-The existing grants below retain their listed scopes. No additional license is specified for the new Earth and furniture materials.
-
-The sixth skill, [Natural Wonders](../skills/afterbloom-paper-wonders/LICENSES.md), has its own scope for the workshop software, selected classic files and local artwork. Its notice travels with each generated project. The table below continues to cover the original five skills, the packaging tools and Paper Town, including identical files in v1.3.0.
+The sixth skill, [Natural Wonders](../skills/afterbloom-paper-wonders/LICENSES.md), has its own scope for the workshop software, selected classic files and local artwork. Its notice travels with each generated project. The table below covers the original five skills, the packaging tools and Paper Town, including identical files in v1.3.0, and the listed Earth and furniture files.
 
 The following paths identify the software and visual material covered by this release. Each scope also applies to the identical files in the corresponding v1.2.0 ZIPs. The five skill folders are `skills/afterbloom-paper-art/`, `skills/afterbloom-paper-terrain/`, `skills/afterbloom-paper-ui/`, `skills/afterbloom-paper-construction/` and `skills/afterbloom-paper-music/`.
 
 | License | Files covered |
 | --- | --- |
-| MIT | `tools/package.py`, `tools/paper_kit.py` and `tools/check_packages.py`. Under `examples/PaperTown/`, all `.py`, `.lua`, `.gd`, `.gdshader`, `.godot` and `.tscn` files. In the five skill folders, `agents/openai.yaml` and the `.gd` and `.gdshader` files in `assets/`. |
-| CC BY 4.0 | Under `examples/PaperTown/` and the five skill folders, the selected `.aseprite` masters, `.png` images and maps, `.gpl` palettes, `ui_pixel_font_*.json` glyph metrics and `proof/PaperTown.mp4`. |
+| MIT | `tools/package.py`, `tools/paper_kit.py` and `tools/check_packages.py`. Under `examples/PaperTown/`, all `.py`, `.lua`, `.gd`, `.gdshader`, `.godot` and `.tscn` files. In the five skill folders, `agents/openai.yaml` and the `.gd` and `.gdshader` files in `assets/`. In `skills/afterbloom-paper-earth/`, `agents/openai.yaml`, `scripts/earth.py`, `app/project.template` and the `.gd`, `.gdshader` and `.tscn` files in `app/`. In `skills/afterbloom-paper-furniture/`, `agents/openai.yaml`, `gallery.html` and the `.py` and `.lua` files. |
+| CC BY 4.0 | Under `examples/PaperTown/` and the five skill folders, the selected `.aseprite` masters, `.png` images and maps, `.gpl` palettes, `ui_pixel_font_*.json` glyph metrics and `proof/PaperTown.mp4`. Under `skills/afterbloom-paper-furniture/`, the selected `.aseprite` masters, `.png` images, `.gif` animations, `.gpl` palettes and sprite `*.json` manifests. |
+
+The Earth compact inputs `app/plate.png`, `app/coast.png`, `app/water.png` and `app/land.bin` are baked from the classic Terrain Atlas. `model/Atlantic.glb` samples those plates. The proof images `proof/Earth.png`, `proof/offline.png` and `proof/model.png`, and `preview/Earth.mp4`, depict that same Atlas terrain. The live Atlas uses the separately hosted [v1.1.0 Terrain-Data](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/Terrain-Data.zip) pack. `--download` can fetch that pack at build time. This repository does not state a license for Terrain-Data or Terrain-Art. Those packs, the Earth files listed in this paragraph, and any data downloaded at build time are excluded from the MIT and CC BY 4.0 grants and keep their original terms.
 
 The selected artwork and media are © 2026 Banana / Afterbloom Project, licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them, including commercially. Give appropriate credit, retain the supplied notices, link to the license and indicate any changes. Do not imply endorsement.
 
@@ -99,7 +99,7 @@ Example credit for an adaptation
 
 Describe your actual changes or omit the last sentence for an unchanged copy.
 
-These grants cover only the specified release files. They grant no trademark rights and do not cover the private game, other prototypes, soundtrack, third-party work or unrelated files. Existing release archives retain their own terms. This release does not relicense the legacy skill, bank, Tidepost or shared Terrain Atlas packs as a whole. The text-only music guide includes no music rights.
+These grants cover only the specified release files. They grant no trademark rights and do not cover the private game, other prototypes, soundtrack, third-party work or unrelated files. Existing release archives retain their own terms. This release does not relicense the legacy skill, bank, Tidepost or shared Terrain Atlas packs as a whole. The Earth files baked from or capturing that Atlas remain outside these grants. The text-only music guide includes no music rights.
 
 <details>
 <summary>Full MIT notice for the software listed above</summary>
