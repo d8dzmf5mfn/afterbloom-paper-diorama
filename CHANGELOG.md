@@ -3,6 +3,7 @@
 - [Paper Earth](skills/afterbloom-paper-earth/README.md) adds a portable Atlantic GLB, an offline viewer and the original live hemisphere camera for the classic Terrain Atlas. The classic four language editions include the new camera.
 - [Paper Furniture](skills/afterbloom-paper-furniture/README.md) adds six complete studies and an Aseprite Lua workbench for creating a new piece. The exporter keeps rotations, casts, normals, visible layers and timing registered.
 - The [combined kit](docs/kit/README.md) contains eight skills. Paper Town and the previous six standalone workshops keep their existing content. The original terrain packs remain pinned to v1.1.0.
+- [License scopes](docs/verification.md#licenses) now list the Earth and furniture software under MIT and the furniture artwork under CC BY 4.0. Atlas-derived Earth terrain files stay outside those grants.
 
 # Afterbloom Paper Diorama v1.3.0
 
