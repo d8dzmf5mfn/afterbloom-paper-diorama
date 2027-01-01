@@ -1,11 +1,13 @@
 ---
 name: afterbloom-paper-diorama
-description: Afterbloom 旧版の 2D 紙模型風ジオラマ、96色の等角ドット絵、車両と住民の動き、Godot 描画、付属の作例を再現・拡張・講評するときに使う。現行の 3D 版、Blender、一般的なゲーム開発は対象外。 2D 地形、滝、4方向のカメラ.
+description: Afterbloom 旧版の 2D 紙模型風ジオラマ、96色の等角ドット絵、車両と住民の動き、Godot 描画、付属の作例を再現・拡張・講評するときに使う。現行の 3D 版、Blender、一般的なゲーム開発は対象外。 2D 地形、滝、4方向のカメラ. 紙の地球
 ---
 
 # Afterbloom ペーパージオラマ
-[2D 地形ガイド](references/terrain.ja.md)で大西洋の地形、山脈、谷、峡谷、滝、河川を4方向から確認できます。
 
+従来版のフォルダーで `python3 -B scripts/terrain.py --out ../atlas --download --earth` を実行すると大西洋から飛び立ちます。Z で表示を切り替えます。地球工房はオフラインでも使えます。家具の制作には `$afterbloom-paper-furniture` を使います。
+
+[2D 地形ガイド](references/terrain.ja.md)で大西洋の地形、山脈、谷、峡谷、滝、河川を4方向から確認できます。
 
 旧版の表現を指定されたときに使う。原本を比較用に残して複製で作業する。3D 版と比較する場合は指定された側だけを変更する。
 

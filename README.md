@@ -2,11 +2,23 @@
 
 # Afterbloom Paper Diorama
 
-Build a tiny isometric town in Godot. Start with a cottage, trace a river through the grass, then lay a road and watch the windows light up at dusk. Six independent skills take you from the first pixel to a playable scene.
+Build a tiny isometric town in Godot. Start with a cottage, trace a river through the grass, then lay a road and watch the windows light up at dusk. Eight independent skills take you from the first pixel to a playable scene.
 
-**[Download the kit](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/Afterbloom-Paper-Kit.zip)**　/　[Watch 19 seconds of play](examples/PaperTown/proof/PaperTown.mp4)　/　[Explore the six-skill kit](docs/kit/README.md)　/　[Find the original v1.1.0 edition](docs/classic/README.md)
+**[Download the kit](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/Afterbloom-Paper-Kit.zip)**　/　[Watch 19 seconds of play](examples/PaperTown/proof/PaperTown.mp4)　/　[Explore the eight-skill kit](docs/kit/README.md)　/　[Find the original v1.1.0 edition](docs/classic/README.md)
 
 ![Paper Town at dusk with five cottages linked to a central plaza beside the stream](examples/PaperTown/proof/dusk.png)
+
+## [Paper Earth](skills/afterbloom-paper-earth/README.md) / [Paper Furniture](skills/afterbloom-paper-furniture/README.md)
+
+Open [the textured Earth model](skills/afterbloom-paper-earth/model/Atlantic.glb), or try the interactive hemisphere with the original map projection. The offline globe covers the game’s Atlantic region. The furniture workshop includes six studies, 24 layered masters and an Aseprite Lua workbench for new designs.
+
+| [Paper Earth](skills/afterbloom-paper-earth/README.md) | [Paper Furniture](skills/afterbloom-paper-furniture/README.md) |
+| --- | --- |
+| ![Paper Earth](skills/afterbloom-paper-earth/proof/Earth.png) | ![Paper Furniture](skills/afterbloom-paper-furniture/references/images/quilt.gif) |
+
+[Watch the globe-to-river flight](preview/Earth.mp4) · [Blind comparison of the three desks](docs/field-test/README.md) · [Atlantic.glb](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/skills/afterbloom-paper-earth/model/Atlantic.glb)
+
+From the classic skill folder, use `python3 -B scripts/terrain.py --out ../atlas --download --earth` to fly above the live Atlantic. Press Z to switch views. The separate Earth workshop works offline. For animated furniture use `$afterbloom-paper-furniture`.
 
 ## Play Paper Town
 
@@ -31,18 +43,20 @@ The classic Atlas already includes Fjord Falls. The [Natural Wonders workshop](s
 
 ## Choose your workshop
 
-**All six** — [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/Afterbloom-Paper-Kit.zip) includes six independent skill folders and one copy of Paper Town. **Just play** — choose [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/PaperTown.zip). **One topic** — open a guide below or extract its standalone ZIP.
+**All eight** — [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/Afterbloom-Paper-Kit.zip) includes eight independent skill folders and one copy of Paper Town. **Just play** — choose [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/PaperTown.zip). **One topic** — open a guide below or extract its standalone ZIP.
 
 | Guide | What you can try offline | Individual ZIP |
 | --- | --- | --- |
-| [Art and models](skills/afterbloom-paper-art/README.md) | Edit a layered cottage and align its colour, normal and glow maps. | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-art.zip) |
-| [Terrain and rendering](skills/afterbloom-paper-terrain/README.md) | Inspect a continuous bank, five registered surfaces and five shaders. | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-terrain.zip) |
-| [Natural Wonders](skills/afterbloom-paper-wonders/README.md) | Lower one ridge, widen a stream and watch its reflection move. | [afterbloom-paper-wonders.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-wonders.zip) |
-| [UI and interaction](skills/afterbloom-paper-ui/README.md) | Read the bitmap tray, inspect glyph spacing and reverse a clock animation. | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-ui.zip) |
-| [Construction workflow](skills/afterbloom-paper-construction/README.md) | Test a blocked site, diagnose a missing link and restore a road. | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-construction.zip) |
-| [Music production](skills/afterbloom-paper-music/README.md) | Write an original loop brief and plan a crossfade. Text only. | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-music.zip) |
+| [Paper Earth](skills/afterbloom-paper-earth/README.md) | Explore the globe offline or export a textured GLB. | [afterbloom-paper-earth.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-earth.zip) |
+| [Paper Furniture](skills/afterbloom-paper-furniture/README.md) | Design a new piece and animate it from four angles. | [afterbloom-paper-furniture.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-furniture.zip) |
+| [Art and models](skills/afterbloom-paper-art/README.md) | Edit a layered cottage and align its colour, normal and glow maps. | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-art.zip) |
+| [Terrain and rendering](skills/afterbloom-paper-terrain/README.md) | Inspect a continuous bank, five registered surfaces and five shaders. | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-terrain.zip) |
+| [Natural Wonders](skills/afterbloom-paper-wonders/README.md) | Lower one ridge, widen a stream and watch its reflection move. | [afterbloom-paper-wonders.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-wonders.zip) |
+| [UI and interaction](skills/afterbloom-paper-ui/README.md) | Read the bitmap tray, inspect glyph spacing and reverse a clock animation. | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-ui.zip) |
+| [Construction workflow](skills/afterbloom-paper-construction/README.md) | Test a blocked site, diagnose a missing link and restore a road. | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-construction.zip) |
+| [Music production](skills/afterbloom-paper-music/README.md) | Write an original loop brief and plan a crossfade. Text only. | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-music.zip) |
 
-[Verify the eight ZIPs](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/SHA256SUMS) / [v1.3.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
+[Verify the ten ZIPs](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/SHA256SUMS) / [v1.4.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
 
 ## Install in Codex
 
@@ -50,7 +64,7 @@ Copy the folders you want from `skills/` into `~/.agents/skills/` for yourself o
 
 > Use `$afterbloom-paper-art` to sketch a bakery for a 2 × 2 lot. Keep the front door readable at 2× and show which windows should glow at night.
 
-The four repository introductions cover the same choices. The six guides and game UI use English. You can read any workshop as ordinary Markdown.
+The two new workshops include four-language quick starts. The detailed code guides and Paper Town UI use English.
 
 ## How one click reaches the screen
 
@@ -73,6 +87,6 @@ Paper Town’s Linux reference run reproduced 14 editable masters and 28 runtime
 
 Keep your existing `afterbloom-paper-diorama` installation. The four legacy languages share one ID. Use one edition at a time. The original bank, Terrain Atlas and Tidepost target Godot 4.8. Only the Atlas needs the separate Terrain-Data archive. Terrain-Art is optional.
 
-[Classic English ZIP](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/afterbloom-paper-diorama-en.zip) / [Terrain Atlas](skills/afterbloom-paper-diorama/references/terrain.md) / [Tidepost](examples/Tidepost/README.md) / [Vehicles and walkers](preview/study.mp4)
+[Classic English ZIP](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.4.0/afterbloom-paper-diorama-en.zip) / [Terrain Atlas](skills/afterbloom-paper-diorama/references/terrain.md) / [Tidepost](examples/Tidepost/README.md) / [Vehicles and walkers](preview/study.mp4)
 
 The bank artwork, Atlas techniques, cottage models and shader programs come from the classic workflow. Paper Town adds a small construction puzzle with original rules. It includes no production simulation, private maps, soundtrack or newer prototype. [MIT for the listed code](docs/verification.md#licenses) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the selected art and media. Credit Banana / Afterbloom Project and describe changes.

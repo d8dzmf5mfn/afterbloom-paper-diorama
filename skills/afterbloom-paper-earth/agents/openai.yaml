@@ -1,0 +1,4 @@
+interface:
+  display_name: "Afterbloom Paper Earth"
+  short_description: "Explore the Atlantic globe and map clicks to terrain"
+  default_prompt: "Use $afterbloom-paper-earth to inspect the globe, land at a valley and check the return to orbit."

@@ -1,11 +1,13 @@
 ---
 name: afterbloom-paper-diorama
-description: Reproduce, extend or critique the classic Afterbloom 2D isometric paper diorama when the brief calls for the old 96-colour Aseprite style, its car and NPC animations, its Godot renderer or the included study. Exclude current 3D, Blender and general game development work. Classic 2D terrain, waterfalls and four camera directions.
+description: Reproduce, extend or critique the classic Afterbloom 2D isometric paper diorama when the brief calls for the old 96-colour Aseprite style, its car and NPC animations, its Godot renderer or the included study. Exclude current 3D, Blender and general game development work. Includes four-direction terrain and the live Atlantic Earth camera.
 ---
 
 # Afterbloom Paper Diorama
-Open the original Atlantic terrain, mountain ranges, valleys, canyons, waterfalls and river basins with the [2D terrain guide](references/terrain.md).
 
+From the classic skill folder, use `python3 -B scripts/terrain.py --out ../atlas --download --earth` to fly above the live Atlantic. Press Z to switch views. The separate Earth workshop works offline. For animated furniture use `$afterbloom-paper-furniture`.
+
+Open the original Atlantic terrain, mountain ranges, valleys, canyons, waterfalls and river basins with the [2D terrain guide](references/terrain.md).
 
 Use this edition for the legacy look. Keep it separate from the new 3D direction. Work on a copy. For a comparison, make changes only in the requested branch of the comparison.
 

@@ -2,11 +2,23 @@
 
 # Afterbloom Paper Diorama
 
-用 Godot 搭一座等距像素小镇。从画一间小屋、沿草地铺出河岸，到连通街道、点亮夜里的窗户，六个独立技能把每一步都做成了可以动手试的例子。
+用 Godot 搭一座等距像素小镇。从画一间小屋、沿草地铺出河岸，到连通街道、点亮夜里的窗户，八个独立技能把每一步都做成了可以动手试的例子。
 
-**[下载技能合集](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/Afterbloom-Paper-Kit.zip)**　/　[看 19 秒实机演示](examples/PaperTown/proof/PaperTown.mp4)　/　[浏览六个技能合集](docs/kit/README.md)　/　[查找 v1.1.0 经典版](docs/classic/README.md)
+**[下载技能合集](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/Afterbloom-Paper-Kit.zip)**　/　[看 19 秒实机演示](examples/PaperTown/proof/PaperTown.mp4)　/　[浏览八个技能合集](docs/kit/README.md)　/　[查找 v1.1.0 经典版](docs/classic/README.md)
 
 ![夕阳下的 Paper Town，五座临溪小屋沿路连向广场](examples/PaperTown/proof/dusk.png)
+
+## [纸上地球](skills/afterbloom-paper-earth/guide.zh-CN.md) / [像素家具工坊](skills/afterbloom-paper-furniture/guide.zh-CN.md)
+
+打开[地球立体模型](skills/afterbloom-paper-earth/model/Atlantic.glb)，或在互动半球中查看游戏的大西洋地图。家具工坊包含六件样例、24 份可编辑原稿和一套 Aseprite Lua 制作工具。
+
+| [纸上地球](skills/afterbloom-paper-earth/guide.zh-CN.md) | [像素家具工坊](skills/afterbloom-paper-furniture/guide.zh-CN.md) |
+| --- | --- |
+| ![纸上地球](skills/afterbloom-paper-earth/proof/Earth.png) | ![像素家具工坊](skills/afterbloom-paper-furniture/references/images/quilt.gif) |
+
+[观看地球到河岸的镜头](preview/Earth.mp4) · [三张书桌的盲测对比](docs/field-test/README.md) · [Atlantic.glb](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/skills/afterbloom-paper-earth/model/Atlantic.glb)
+
+在经典技能目录运行 `python3 -B scripts/terrain.py --out ../atlas --download --earth` 进入实时大西洋半球，按 Z 切换视角。独立地球工坊支持离线运行。制作家具时使用 `$afterbloom-paper-furniture`。
 
 ## 先玩一局 Paper Town
 
@@ -31,18 +43,20 @@ godot --path examples/PaperTown/godot
 
 ## 按需选择技能
 
-**全部下载**可选 [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/Afterbloom-Paper-Kit.zip)，内含六个独立技能文件夹和一份 Paper Town。**只想试玩**可选 [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/PaperTown.zip)。**专注一个主题**可直接阅读下面的指南，或解压对应的独立包。
+**全部下载**可选 [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/Afterbloom-Paper-Kit.zip)，内含八个独立技能文件夹和一份 Paper Town。**只想试玩**可选 [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/PaperTown.zip)。**专注一个主题**可直接阅读下面的指南，或解压对应的独立包。
 
 | 指南 | 可以离线练习的内容 | 独立压缩包 |
 | --- | --- | --- |
-| [美术与模型](skills/afterbloom-paper-art/README.md) | 编辑分层小屋，对齐色彩、法线和发光贴图。 | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-art.zip) |
-| [地形与渲染](skills/afterbloom-paper-terrain/README.md) | 拆解连续河岸、五张配套贴图和五个着色器。 | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-terrain.zip) |
-| [自然奇观](skills/afterbloom-paper-wonders/README.md) | 降低一侧山脊，调宽水流，观察倒影的变化。 | [afterbloom-paper-wonders.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-wonders.zip) |
-| [界面与交互](skills/afterbloom-paper-ui/README.md) | 检查像素字距、工具栏状态和时钟的反向动画。 | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-ui.zip) |
-| [建造流程](skills/afterbloom-paper-construction/README.md) | 验证占地、排查断路、撤销编辑。 | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-construction.zip) |
-| [音乐制作](skills/afterbloom-paper-music/README.md) | 编写原创循环音乐需求和交叉淡化方案。仅含文字。 | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-music.zip) |
+| [纸上地球](skills/afterbloom-paper-earth/guide.zh-CN.md) | 离线探索地球并导出带贴图的 GLB。 | [afterbloom-paper-earth.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-earth.zip) |
+| [像素家具工坊](skills/afterbloom-paper-furniture/guide.zh-CN.md) | 制作一件新家具，检查四方向的可逆动画。 | [afterbloom-paper-furniture.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-furniture.zip) |
+| [美术与模型](skills/afterbloom-paper-art/README.md) | 编辑分层小屋，对齐色彩、法线和发光贴图。 | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-art.zip) |
+| [地形与渲染](skills/afterbloom-paper-terrain/README.md) | 拆解连续河岸、五张配套贴图和五个着色器。 | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-terrain.zip) |
+| [自然奇观](skills/afterbloom-paper-wonders/README.md) | 降低一侧山脊，调宽水流，观察倒影的变化。 | [afterbloom-paper-wonders.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-wonders.zip) |
+| [界面与交互](skills/afterbloom-paper-ui/README.md) | 检查像素字距、工具栏状态和时钟的反向动画。 | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-ui.zip) |
+| [建造流程](skills/afterbloom-paper-construction/README.md) | 验证占地、排查断路、撤销编辑。 | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-construction.zip) |
+| [音乐制作](skills/afterbloom-paper-music/README.md) | 编写原创循环音乐需求和交叉淡化方案。仅含文字。 | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-music.zip) |
 
-[核对八个压缩包的校验值](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/SHA256SUMS) / [v1.3.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
+[核对十个压缩包的校验值](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/SHA256SUMS) / [v1.4.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
 
 ## 安装到 Codex
 
@@ -50,7 +64,7 @@ godot --path examples/PaperTown/godot
 
 > 使用 `$afterbloom-paper-art` 为 2 × 2 的地块设计一间面包店。在 2 倍缩放下能看清正门，并标出夜晚亮灯的窗户。
 
-仓库首页提供四种语言，六个技能的详细指南和游戏界面使用英文。也可以直接阅读 Markdown，无需安装。
+两个新工坊提供四语入门指南，详细技术说明和游戏界面使用英文。
 
 ## 点下鼠标后，画面如何更新
 
@@ -73,6 +87,6 @@ Linux 参考测试重建了 14 个可编辑原稿和 28 张运行时贴图，283
 
 保留已有的 `afterbloom-paper-diorama` 即可。旧版四种语言共用一个 ID，只安装其中一种。原有河岸示例、地形图集和 Tidepost 面向 Godot 4.8。仅地形图集需要单独的 Terrain-Data，Terrain-Art 可选。
 
-[经典版简体中文 ZIP](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/afterbloom-paper-diorama-zh-CN.zip) / [地形图集](skills/afterbloom-paper-diorama/references/terrain.zh-CN.md) / [Tidepost](examples/Tidepost/README.zh-CN.md) / [车辆与行人](preview/study.mp4)
+[经典版简体中文 ZIP](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.4.0/afterbloom-paper-diorama-zh-CN.zip) / [地形图集](skills/afterbloom-paper-diorama/references/terrain.zh-CN.md) / [Tidepost](examples/Tidepost/README.zh-CN.md) / [车辆与行人](preview/study.mp4)
 
 河岸美术、图集技法、小屋模型和着色器沿用经典工作流。Paper Town 新增了独立设计的建造谜题，不含正式游戏模拟、私人地图、原声或新版原型。[列明的代码采用 MIT 许可](docs/verification.md#licenses)，指定美术和媒体采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。请署名 Banana / Afterbloom Project，并说明所做的修改。

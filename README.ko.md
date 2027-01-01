@@ -2,11 +2,23 @@
 
 # Afterbloom Paper Diorama
 
-Godot에서 작은 아이소메트릭 마을을 만들어 보세요. 집 한 채를 그리고 풀밭에 물길을 낸 뒤 길을 이으면, 해 질 무렵 창문에 불이 켜집니다. 여섯 가지 독립 스킬로 첫 픽셀부터 직접 조작할 수 있는 장면까지 만들어 볼 수 있습니다.
+Godot에서 작은 아이소메트릭 마을을 만들어 보세요. 집 한 채를 그리고 풀밭에 물길을 낸 뒤 길을 이으면, 해 질 무렵 창문에 불이 켜집니다. 여덟 가지 독립 스킬로 첫 픽셀부터 직접 조작할 수 있는 장면까지 만들어 볼 수 있습니다.
 
-**[통합 키트 다운로드](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/Afterbloom-Paper-Kit.zip)**　/　[19초 플레이 영상](examples/PaperTown/proof/PaperTown.mp4)　/　[스킬 여섯 개 둘러보기](docs/kit/README.md)　/　[기존 v1.1.0 버전](docs/classic/README.md)
+**[통합 키트 다운로드](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/Afterbloom-Paper-Kit.zip)**　/　[19초 플레이 영상](examples/PaperTown/proof/PaperTown.mp4)　/　[스킬 여덟 개 둘러보기](docs/kit/README.md)　/　[기존 v1.1.0 버전](docs/classic/README.md)
 
 ![해 질 무렵 시냇가의 다섯 집이 중앙 광장으로 이어진 Paper Town](examples/PaperTown/proof/dusk.png)
+
+## [종이 지구](skills/afterbloom-paper-earth/guide.ko.md) / [픽셀 가구 공방](skills/afterbloom-paper-furniture/guide.ko.md)
+
+[지구 모델](skills/afterbloom-paper-earth/model/Atlantic.glb)과 게임의 대서양을 보여 주는 반구 카메라를 제공합니다. 가구 공방에는 예시 여섯 점과 편집용 원본 24개, Aseprite Lua 제작 도구가 들어 있습니다.
+
+| [종이 지구](skills/afterbloom-paper-earth/guide.ko.md) | [픽셀 가구 공방](skills/afterbloom-paper-furniture/guide.ko.md) |
+| --- | --- |
+| ![종이 지구](skills/afterbloom-paper-earth/proof/Earth.png) | ![픽셀 가구 공방](skills/afterbloom-paper-furniture/references/images/quilt.gif) |
+
+[지구에서 강으로 내려가는 영상](preview/Earth.mp4) · [책상 블라인드 비교](docs/field-test/README.md) · [Atlantic.glb](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/skills/afterbloom-paper-earth/model/Atlantic.glb)
+
+기존 스킬 폴더에서 `python3 -B scripts/terrain.py --out ../atlas --download --earth`로 대서양 지도와 연결합니다. Z로 화면을 바꿉니다. 지구 공방은 오프라인에서도 작동합니다. 가구 제작에는 `$afterbloom-paper-furniture`를 사용하세요.
 
 ## Paper Town 플레이하기
 
@@ -31,18 +43,20 @@ godot --path examples/PaperTown/godot
 
 ## 주제 선택하기
 
-**통합 키트** [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/Afterbloom-Paper-Kit.zip)에는 독립된 스킬 폴더 여섯 개와 Paper Town 한 부가 들어 있습니다. **플레이만** 하려면 [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/PaperTown.zip)을 선택하세요. **한 가지 주제**만 필요하면 아래 안내를 보거나 해당 ZIP을 풀면 됩니다.
+**통합 키트** [Afterbloom-Paper-Kit.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/Afterbloom-Paper-Kit.zip)에는 독립된 스킬 폴더 여덟 개와 Paper Town 한 부가 들어 있습니다. **플레이만** 하려면 [PaperTown.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/PaperTown.zip)을 선택하세요. **한 가지 주제**만 필요하면 아래 안내를 보거나 해당 ZIP을 풀면 됩니다.
 
 | 안내 | 오프라인으로 해 볼 일 | 개별 ZIP |
 | --- | --- | --- |
-| [아트와 모델](skills/afterbloom-paper-art/README.md) | 집의 레이어를 편집하고 색상, 노멀, 발광 맵을 맞춥니다. | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-art.zip) |
-| [지형과 렌더링](skills/afterbloom-paper-terrain/README.md) | 연속된 강둑, 같은 좌표에 맞춘 이미지 다섯 장, 셰이더 다섯 개를 살펴봅니다. | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-terrain.zip) |
-| [자연경관](skills/afterbloom-paper-wonders/README.md) | 한쪽 능선을 낮추고 물줄기 폭을 바꿔 수면에 비친 모습을 살펴봅니다. | [afterbloom-paper-wonders.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-wonders.zip) |
-| [UI와 상호작용](skills/afterbloom-paper-ui/README.md) | 비트맵 글자 간격, 도구 선택 상태, 시계 애니메이션의 방향 전환을 확인합니다. | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-ui.zip) |
-| [건설 과정](skills/afterbloom-paper-construction/README.md) | 부지를 검사하고 끊긴 길의 원인을 찾아 편집을 되돌립니다. | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-construction.zip) |
-| [음악 제작](skills/afterbloom-paper-music/README.md) | 창작 루프의 제작 요청서와 크로스페이드 계획을 작성합니다. 텍스트만 제공합니다. | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/afterbloom-paper-music.zip) |
+| [종이 지구](skills/afterbloom-paper-earth/guide.ko.md) | 대서양 지구본에서 육지를 선택하고 GLB를 내보냅니다. | [afterbloom-paper-earth.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-earth.zip) |
+| [픽셀 가구 공방](skills/afterbloom-paper-furniture/guide.ko.md) | 가구 한 점을 설계하고 네 방향에서 움직임을 확인합니다. | [afterbloom-paper-furniture.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-furniture.zip) |
+| [아트와 모델](skills/afterbloom-paper-art/README.md) | 집의 레이어를 편집하고 색상, 노멀, 발광 맵을 맞춥니다. | [afterbloom-paper-art.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-art.zip) |
+| [지형과 렌더링](skills/afterbloom-paper-terrain/README.md) | 연속된 강둑, 같은 좌표에 맞춘 이미지 다섯 장, 셰이더 다섯 개를 살펴봅니다. | [afterbloom-paper-terrain.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-terrain.zip) |
+| [자연경관](skills/afterbloom-paper-wonders/README.md) | 한쪽 능선을 낮추고 물줄기 폭을 바꿔 수면에 비친 모습을 살펴봅니다. | [afterbloom-paper-wonders.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-wonders.zip) |
+| [UI와 상호작용](skills/afterbloom-paper-ui/README.md) | 비트맵 글자 간격, 도구 선택 상태, 시계 애니메이션의 방향 전환을 확인합니다. | [afterbloom-paper-ui.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-ui.zip) |
+| [건설 과정](skills/afterbloom-paper-construction/README.md) | 부지를 검사하고 끊긴 길의 원인을 찾아 편집을 되돌립니다. | [afterbloom-paper-construction.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-construction.zip) |
+| [음악 제작](skills/afterbloom-paper-music/README.md) | 창작 루프의 제작 요청서와 크로스페이드 계획을 작성합니다. 텍스트만 제공합니다. | [afterbloom-paper-music.zip](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/afterbloom-paper-music.zip) |
 
-[ZIP 8개의 체크섬](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/SHA256SUMS) / [v1.3.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
+[ZIP 10개의 체크섬](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/SHA256SUMS) / [v1.4.0](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/CHANGELOG.md)
 
 ## Codex에 설치하기
 
@@ -50,7 +64,7 @@ godot --path examples/PaperTown/godot
 
 > `$afterbloom-paper-art`로 2 × 2칸 부지에 들어갈 빵집을 그려 주세요. 2배 확대에서 정문이 잘 보이고 밤에 어느 창문에 빛이 들어올지 표시해 주세요.
 
-저장소 첫 화면은 네 언어로 제공됩니다. 여섯 가지 스킬의 상세 안내와 게임 UI는 영어입니다. 설치 없이 Markdown으로 읽어도 됩니다.
+새 공방 두 개의 시작 안내는 네 언어를 지원하며 상세 기술 문서와 게임 UI는 영어입니다.
 
 ## 클릭 한 번이 화면에 반영되는 과정
 
@@ -73,6 +87,6 @@ Linux에서 편집 가능한 원본 14개와 이미지 28장을 재생성했고 
 
 기존 `afterbloom-paper-diorama`를 그대로 사용하세요. 기존 네 언어 버전은 ID가 같으므로 하나만 설치합니다. 원래의 강둑 예제, 지형 아틀라스, Tidepost는 Godot 4.8용입니다. 별도 Terrain-Data 파일은 지형 아틀라스에만 필요합니다. Terrain-Art는 선택 사항입니다.
 
-[기존 한국어 ZIP](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.1.0/afterbloom-paper-diorama-ko.zip) / [지형 아틀라스](skills/afterbloom-paper-diorama/references/terrain.ko.md) / [Tidepost](examples/Tidepost/README.ko.md) / [차량과 보행자](preview/study.mp4)
+[기존 한국어 ZIP](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/releases/download/v1.4.0/afterbloom-paper-diorama-ko.zip) / [지형 아틀라스](skills/afterbloom-paper-diorama/references/terrain.ko.md) / [Tidepost](examples/Tidepost/README.ko.md) / [차량과 보행자](preview/study.mp4)
 
 강둑 아트, 아틀라스 기법, 집 모델, 셰이더는 기존 제작 방식에서 가져왔습니다. Paper Town은 독립적인 규칙을 적용한 작은 건설 퍼즐입니다. 본편 시뮬레이션, 비공개 지도, 사운드트랙과 신규 프로토타입은 포함하지 않습니다. [명시된 코드는 MIT](docs/verification.md#licenses), 선택된 아트와 영상은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)을 따릅니다. Banana / Afterbloom Project를 표기하고 변경 사항을 밝혀 주세요.

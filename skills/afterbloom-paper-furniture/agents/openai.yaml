@@ -1,0 +1,4 @@
+interface:
+  display_name: "Afterbloom Paper Furniture"
+  short_description: "Build animated furniture from four matched views"
+  default_prompt: "Use $afterbloom-paper-furniture to design a cottage fitting, prove its moving parts clear the frame and show all four angles."

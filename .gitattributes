@@ -3,3 +3,6 @@
 *.gif binary
 *.aseprite binary
 *.mp4 binary
+*.glb binary
+*.bin binary
+*.zip binary

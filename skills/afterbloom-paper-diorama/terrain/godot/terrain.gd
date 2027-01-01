@@ -36,6 +36,7 @@ var trees := Woodland.new()
 var trail := IsoTrailCanvas.new()
 var waves := IsoWaterWaveSim.new()
 var camera := Camera2D.new()
+var orbit := preload("res://scripts/iso/hemisphere/orbit.gd").new()
 var turn_input := Cam.new()
 var shadow := Sprite2D.new()
 var mask := Node2D.new()
@@ -112,8 +113,31 @@ func _ready() -> void:
 	wind.set_override(sim.state,true,0.65)
 	trees.prepare()
 	jump(start)
+	if "--earth" in args:
+		if not enter_orbit(): push_error("Earth requires an Atlantic site.")
+
+func enter_orbit() -> bool:
+	if not orbit.begin(self): return false
+	var labels := {
+		"en":"Earth    Click land to descend     Esc to return     Space to pause",
+		"ja":"地球    陸地をクリックして移動    Esc で戻る    スペースで停止",
+		"ko":"지구    육지를 클릭하여 이동    Esc 복귀    스페이스 정지",
+		"zh-CN":"地球    单击陆地降落    Esc 返回    空格暂停"
+	}
+	get_window().title = labels[language]
+	return true
+
+func land(point: Vector2, magnification: float) -> void:
+	if point != camera.position:
+		var n: int = sim.grid.grid_w
+		focus = Cam.compute_focal_grid_f(point,true,_chunk_renderer,_height,n,n,valley_rect,n,_rot_index)
+		offset_y = 0.0
+	camera.zoom = Vector2.ONE * magnification
+	_reframe()
+	_title()
 
 func _exit_tree() -> void:
+	orbit.close(self,true)
 	if is_instance_valid(_sorted_layer): _unmount()
 	trees.release()
 
@@ -149,6 +173,7 @@ func _basins() -> Array:
 		_chunk_renderer.amazon,_chunk_renderer.floodplain]
 
 func _unmount() -> void:
+	orbit.close(self,true)
 	if is_instance_valid(_chunk_renderer):
 		for obj in _basins():
 			obj.clear()
@@ -256,12 +281,14 @@ func _height(x: int,y: int) -> float:
 func pick(wp: Vector2) -> Vector2i:
 	if not is_continent_mode():
 		return Grid.world_to_grid(wp,layout,layout,_rot_index)+valley_rect.position
-	if layout == 3:
+	# Orbit picks the geographic surface. A painted foreground rim can
+	# cover the water in one local view without changing the surveyed cell.
+	if layout == 3 and not orbit.active:
 		for relief in _basins()+[_chunk_renderer.gorge]:
 			var picked: Vector2i = relief.pick(sim.grid,_rot_index,wp)
 			if picked.x>=0: return picked
 	var p := Grid.world_to_grid_elevated(wp,_height,sim.grid.grid_w,sim.grid.grid_h,_rot_index)
-	return _chunk_renderer.canyon.resolve(wp,p)
+	return p if orbit.active else _chunk_renderer.canyon.resolve(wp,p)
 
 func _reframe() -> void:
 	camera.position = (project(focus)+Vector2(0,offset_y)).round()
@@ -358,12 +385,16 @@ func _step(dt: float) -> void:
 func _process(delta: float) -> void:
 	if layout<0: return
 	_step(0.0 if frozen else minf(delta,0.1))
+	orbit.step(self, minf(delta,0.1))
 
 func _title() -> void:
 	if get_viewport() != get_tree().root: return
-	get_window().title = "%s   %d°   %d×     %s" % [Catalog.NAMES[language][current],90*_rot_index,roundi(camera.zoom.x),Catalog.HELP[language]]
+	get_window().title = "%s   %d°   %d×     %s" % [Catalog.NAMES[language][current],90*_rot_index,roundi(camera.zoom.x),Catalog.HELP[language]] + ("    Z  Earth" if layout==3 else "")
 
 func _unhandled_input(event: InputEvent) -> void:
+	if orbit.active:
+		orbit.handle(self,event)
+		return
 	if layout<0: return
 	if event is InputEventMouseButton:
 		if turn_input.handle_mouse_button(event,true,true).consumed: return
@@ -391,6 +422,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			_reframe()
 	elif event is InputEventKey and event.pressed and not event.echo and not event.is_command_or_control_pressed():
 		match event.keycode:
+			KEY_Z: enter_orbit()
 			KEY_LEFT: jump(current-1)
 			KEY_RIGHT: jump(current+1)
 			KEY_HOME: jump(current)

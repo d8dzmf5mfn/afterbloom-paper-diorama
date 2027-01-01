@@ -1,8 +1,8 @@
 # Afterbloom Paper Kit
 
-**Six independent skills and one playable town.** Start with any folder. The examples work offline, and you can inspect every workshop without installing an agent.
+**Eight independent skills and one playable town.** Start with any folder. The examples work offline, and you can inspect every workshop without installing an agent.
 
-[Download the complete kit](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/Afterbloom-Paper-Kit.zip) / [Watch the silent 19-second solution](../../examples/PaperTown/proof/PaperTown.mp4) / [Open the game guide](../../examples/PaperTown/README.md)
+[Download the complete kit](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/Afterbloom-Paper-Kit.zip) / [Watch the silent 19-second solution](../../examples/PaperTown/proof/PaperTown.mp4) / [Open the game guide](../../examples/PaperTown/README.md)
 
 ![Paper Town in daylight](../../examples/PaperTown/proof/start.png)
 
@@ -16,8 +16,10 @@
 | [afterbloom-paper-ui](../../skills/afterbloom-paper-ui/README.md) | Distinguish selection from disabled Undo. |
 | [afterbloom-paper-construction](../../skills/afterbloom-paper-construction/README.md) | Link two homes along four new road cells. |
 | [afterbloom-paper-music](../../skills/afterbloom-paper-music/README.md) | Plan a 48-second loop and a reversible transition in text. |
+| [afterbloom-paper-earth](../../skills/afterbloom-paper-earth/README.md) | Tilt the Atlantic globe, pick land or open the textured GLB. |
+| [afterbloom-paper-furniture](../../skills/afterbloom-paper-furniture/README.md) | Study six pieces, then build a new mechanism in four directions. |
 
-## Install one or all six
+## Install one or all eight
 
 1. Extract `Afterbloom-Paper-Kit.zip`. Each folder inside `skills/` is a complete skill. A single-skill ZIP opens directly to one such folder.
 2. For Codex, copy the selected folders into `~/.agents/skills/` for personal use or `.agents/skills/` at your project root. A host already configured for `~/.codex/skills/` can use that directory instead. Use one discovery location and retain the folder names. Avoid overwriting custom versions.
@@ -44,8 +46,14 @@ godot --headless --path godot --import
 godot --headless --path godot --script res://tests/run.gd
 ```
 
-See [BUILD.md](../../examples/PaperTown/BUILD.md) for the ten-stage art rebuild and native capture steps. The [source map](../../examples/PaperTown/SOURCES.md) identifies the public inputs and selected classic materials. The kit includes a top-level `SHA256SUMS` and individual manifests for the six skills and demo.
+See [BUILD.md](../../examples/PaperTown/BUILD.md) for the ten-stage art rebuild and native capture steps. The [source map](../../examples/PaperTown/SOURCES.md) identifies the public inputs and selected classic materials. The kit includes a top-level `SHA256SUMS` and individual manifests for the eight skills and demo.
+
+## Two more ways to explore
+
+Open [the Atlantic mesh](../../skills/afterbloom-paper-earth/model/Atlantic.glb) in a glTF viewer or follow [Paper Earth](../../skills/afterbloom-paper-earth/README.md) for the compact Godot viewer. The independently downloadable classic skill connects the same camera to the full Atlantic terrain. Its data pack is only needed for live terrain.
+
+Open [the local furniture gallery](../../skills/afterbloom-paper-furniture/gallery.html) in a browser. The drawing workflow in [Paper Furniture](../../skills/afterbloom-paper-furniture/README.md) uses Aseprite Lua. Try the gallery without installing any editor.
 
 ## Boundaries
 
-The six guides and demo UI use English. The existing `afterbloom-paper-diorama` skill, Tidepost and the large Terrain Atlas packs are separate v1.1.0 downloads. These six modules have unique IDs and can coexist with one legacy language edition. The project uses newly written toy rules, a fixed 2D view and a single spring surface. The music guide is text only. No soundtrack, production simulation or private map is required. Each included folder carries its own license notice. Listed code uses MIT. Selected artwork and media use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credited to Banana / Afterbloom Project. [Full scope and attribution](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/docs/verification.md#licenses).
+The workshops have distinct IDs and can coexist with one classic language edition. The Earth and furniture workshops include English instructions and Japanese, Korean and Simplified Chinese quick starts. Paper Town is still a separate fixed-view game. No game saves, soundtrack or private city simulation are included. The music guide contains text only. See [the existing license scopes and attribution](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/blob/main/docs/verification.md#licenses).

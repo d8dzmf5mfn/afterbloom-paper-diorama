@@ -13,26 +13,30 @@ Open `dist/README.md` for a local index. Share a skill as its entire ZIP. The Na
 
 | Output | Contents |
 | --- | --- |
-| `afterbloom-paper-{art,terrain,ui,construction,music,wonders}.zip` | Six separate ZIPs. Each has one named folder with a landing README, SKILL.md, agent metadata, local references and a checksum file. |
+| `afterbloom-paper-{art,terrain,ui,construction,music,wonders,earth,furniture}.zip` | Eight separate ZIPs. Each has one named folder with a landing README, SKILL.md, agent metadata, local references and a checksum file. |
 | `PaperTown.zip` | Self-contained example. Unpack and follow [the game guide](../examples/PaperTown/README.md). |
-| `Afterbloom-Paper-Kit.zip` | [Kit instructions](kit/README.md), the six skill folders, one identical copy of the example and a combined manifest. |
-| `Paper-Kit.sha256` | SHA-256 values of the eight new ZIPs. |
+| `Afterbloom-Paper-Kit.zip` | [Kit instructions](kit/README.md), the eight skill folders, one identical copy of the example and a combined manifest. |
+| `Paper-Kit.sha256` | SHA-256 values of the ten ZIPs. |
 | `afterbloom-paper-diorama-{en,ja,ko,zh-CN}.zip` and `Tidepost.zip` | The five existing local builds. The four translations share a single legacy ID. |
 | `SHA256SUMS` | Original seven entries, including the two separately hosted [classic terrain packs](classic/README.md). |
 
 `tools/paper_kit.py` lists the allowed module files. Each Paper Town copy must match the corresponding entry in Paper Town’s source inventory. If a mirror changes, check [its origin](../examples/PaperTown/SOURCES.md) before changing the asset or inventory. The kit’s README rewrites source links to point into its own folders. Every new ZIP uses sorted paths, a fixed timestamp and DEFLATE level 9. Archive bytes may vary between compressor versions. Compare decoded assets and file manifests when changing toolchains.
 
-The [v1.3.0 tracked download checksum file](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.3.0/SHA256SUMS) is the same eight-entry list as `dist/Paper-Kit.sha256`. Save it as `Paper-Kit.sha256` to run the checker below. In a source build, `dist/SHA256SUMS` remains the separate legacy list.
+The [v1.4.0 tracked download checksum file](https://raw.githubusercontent.com/d8dzmf5mfn/afterbloom-paper-diorama/main/downloads/v1.4.0/SHA256SUMS) is the same ten-entry list as `dist/Paper-Kit.sha256`. Save it as `Paper-Kit.sha256` to run the checker below. In a source build, `dist/SHA256SUMS` remains the separate legacy list.
 
 ## Check without a checkout
 
-Copy just the eight new ZIPs, `Paper-Kit.sha256` and [check_packages.py](../tools/check_packages.py) into an empty folder. From that folder run the following command.
+Copy just the ten ZIPs, `Paper-Kit.sha256` and [check_packages.py](../tools/check_packages.py) into an empty folder. From that folder run the following command.
 
 ```sh
 python3 -B check_packages.py .
 ```
 
-The checker verifies the ZIP hashes, names and CRCs, extracts into temporary directories, checks all internal manifests, resolves local Markdown links and compares the skill and example files against the combined kit. It also checks the skill IDs, required metadata and text-only music contents. With `--legacy`, keep the generated classic ZIPs, `README.md` and `SHA256SUMS` alongside the eight new ZIPs. The two external Atlas archives are checked only when supplied. A checksum can detect local changes. It does not authenticate a publisher.
+The checker verifies the ZIP hashes, names and CRCs, extracts into temporary directories, checks all internal manifests, resolves local Markdown links and compares the skill and example files against the combined kit. It also checks the skill IDs, required metadata and text-only music contents. With `--legacy`, keep the generated classic ZIPs, `README.md` and `SHA256SUMS` alongside the ten ZIPs. The two external Atlas archives are checked only when supplied. A checksum can detect local changes. It does not authenticate a publisher.
+
+## Earth and furniture
+
+Both folders contain a sorted inventory of their own dependencies. Packaging verifies those hashes and their archive checker compares the standalone files against the combined kit. Follow the [Earth instructions](../skills/afterbloom-paper-earth/README.md) to run the inverse projection checks or regenerate the GLB. [Paper Furniture](../skills/afterbloom-paper-furniture/README.md) explains the independent Aseprite builds. Verify each study on a fresh copy. Master geometry checks and human visual review answer different questions.
 
 ## Check Natural Wonders separately
 
@@ -75,6 +79,8 @@ The new archives include English instructions and selected 2D technical samples.
 
 
 ## Licenses
+
+The existing grants below retain their listed scopes. No additional license is specified for the new Earth and furniture materials.
 
 The sixth skill, [Natural Wonders](../skills/afterbloom-paper-wonders/LICENSES.md), has its own scope for the workshop software, selected classic files and local artwork. Its notice travels with each generated project. The table below continues to cover the original five skills, the packaging tools and Paper Town, including identical files in v1.3.0.
 

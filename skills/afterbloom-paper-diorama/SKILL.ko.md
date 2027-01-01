@@ -1,11 +1,13 @@
 ---
 name: afterbloom-paper-diorama
-description: Afterbloom 초기 2D 종이 디오라마, 96색 등각 픽셀 아트, 차량과 주민 애니메이션, Godot 렌더링 또는 동봉 예제를 재현하거나 확장하고 검토할 때 사용한다. 현재 3D 방향, Blender, 일반 게임 개발은 대상에서 제외한다. 2D 지형, 폭포와 네 방향 카메라.
+description: Afterbloom 초기 2D 종이 디오라마, 96색 등각 픽셀 아트, 차량과 주민 애니메이션, Godot 렌더링 또는 동봉 예제를 재현하거나 확장하고 검토할 때 사용한다. 현재 3D 방향, Blender, 일반 게임 개발은 대상에서 제외한다. 2D 지형, 폭포와 네 방향 카메라. 종이 지구
 ---
 
 # Afterbloom 종이 디오라마
-[2D 지형 안내서](references/terrain.ko.md)에서 대서양의 산맥, 골짜기, 협곡, 폭포와 강 유역을 네 방향으로 살펴볼 수 있습니다.
 
+기존 스킬 폴더에서 `python3 -B scripts/terrain.py --out ../atlas --download --earth`로 대서양 지도와 연결합니다. Z로 화면을 바꿉니다. 지구 공방은 오프라인에서도 작동합니다. 가구 제작에는 `$afterbloom-paper-furniture`를 사용하세요.
+
+[2D 지형 안내서](references/terrain.ko.md)에서 대서양의 산맥, 골짜기, 협곡, 폭포와 강 유역을 네 방향으로 살펴볼 수 있습니다.
 
 이전 미술 양식을 요청받았을 때 사용한다. 비교할 원본을 남기고 복사본에서 작업한다. 3D 버전과 비교할 때는 요청받은 쪽만 수정한다.
 

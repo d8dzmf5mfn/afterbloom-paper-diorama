@@ -72,6 +72,7 @@ def main():
     parser.add_argument("--site", default="iguazu")
     parser.add_argument("--turn", type=int, choices=range(4), default=0)
     parser.add_argument("--godot", default=os.getenv("GODOT","godot"))
+    parser.add_argument("--earth", action="store_true", help="Open the live Atlantic hemisphere")
     parser.add_argument("--view", action="store_true", help="Import and open the atlas")
     args = parser.parse_args()
     out = args.out.expanduser().resolve()
@@ -100,10 +101,10 @@ def main():
         (stage / "godot/assets/.gdignore").touch()
         stage.rename(out)
     print("Open", out / "godot/project.godot", flush=True)
-    if args.view:
+    if args.view or args.earth:
         cmd = [args.godot, "--path", str(out / "godot")]
         subprocess.run(cmd + ["--headless", "--import"], check=True)
-        subprocess.run(cmd + ["--", "--site="+args.site, "--turn="+str(args.turn), "--lang="+args.lang], check=True)
+        subprocess.run(cmd + ["--", "--site="+args.site, "--turn="+str(args.turn), "--lang="+args.lang] + (["--earth"] if args.earth else []), check=True)
 
 
 if __name__ == "__main__":

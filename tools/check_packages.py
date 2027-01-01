@@ -7,7 +7,7 @@ import re
 import tempfile
 from zipfile import ZipFile
 
-SKILLS = ["afterbloom-paper-" + part for part in ("art", "terrain", "ui", "construction", "music", "wonders")]
+SKILLS = ["afterbloom-paper-" + part for part in ("art", "terrain", "ui", "construction", "music", "wonders", "earth", "furniture")]
 KIT = "Afterbloom-Paper-Kit"
 LEGACY = "afterbloom-paper-diorama"
 LANGS = ("en", "ja", "ko", "zh-CN")
@@ -129,7 +129,7 @@ def check(dist, legacy=False):
             expected.update("skills/" + name + "/" + f for f in files)
         require(set(inventory(kit)) == expected, "Unexpected kit files")
         count = check_links(kit, kit.rglob("*.md"))
-        print(f"PASS {KIT}  {len(expected)} files  {count} local links  six skills and PaperTown identical")
+        print(f"PASS {KIT}  {len(expected)} files  {count} local links  eight skills and PaperTown identical")
         if legacy:
             old = hashes(dist / "SHA256SUMS")
             editions = {f"{LEGACY}-{lang}.zip" for lang in LANGS}
@@ -153,7 +153,7 @@ def check(dist, legacy=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("dist", type=Path, help="Folder holding eight new ZIPs and Paper-Kit.sha256")
+    parser.add_argument("dist", type=Path, help="Folder holding ten ZIPs and Paper-Kit.sha256")
     parser.add_argument("--legacy", action="store_true", help="Also verify the original editions and local index")
     args = parser.parse_args()
     check(args.dist.resolve(), args.legacy)

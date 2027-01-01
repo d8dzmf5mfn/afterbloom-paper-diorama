@@ -1,5 +1,10 @@
 # 2D Terrain Atlas
 
+## Paper Earth
+
+From the classic skill folder, use `python3 -B scripts/terrain.py --out ../atlas --download --earth` to fly above the live Atlantic. Press Z to switch views. The separate Earth workshop works offline. For animated furniture use `$afterbloom-paper-furniture`.
+
+
 The atlas uses the 2D terrain modules from 25 December 2026 and a new standalone viewer. It includes the 384 × 384 Atlantic map, both revisions of the 96 × 96 continent and 18, 24 and 28 tile valley slabs. Twenty starting views cover alpine ridges, valleys, canyon relief, animated waterfalls, river basins, ordinary slopes, dunes and coasts.
 
 The camera in the original bank study is fixed. The separate terrain viewer supports all four directions. Left and right arrows change sites. Drag with the left mouse button to pan. Right-click to turn 90°, Alt + right-click to turn back, or drag with the middle button. Scroll for 1–4× zoom. Home recentres, L changes the light, W switches winter and Space pauses. Click to inspect a cell or disturb open water.

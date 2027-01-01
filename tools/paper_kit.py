@@ -34,6 +34,8 @@ REFS = {
         "proof/route.png", "godot/scripts/board.gd", "godot/scripts/iso/iso_grid_math.gd",
     ),
     "wonders": (),
+    "earth": (),
+    "furniture": (),
     "music": ("MUSIC.md",),
 }
 
@@ -129,6 +131,17 @@ def manifest(files):
 def module(key, demo):
     root = ROOT / "skills" / (PREFIX + key)
     entries = {f: read(root, f) for f in BASE_FILES}
+    if key in ("earth", "furniture"):
+        listed = read(root, "SHA256SUMS")
+        entries = {}
+        for row in listed.decode("utf-8").splitlines():
+            checksum, name = row.split("  ", 1)
+            data = read(root, name)
+            if digest(data) != checksum or name in entries or name == "SHA256SUMS":
+                raise ValueError(f"Invalid {key} member {name}")
+            entries[name] = data
+        if manifest(entries) != listed or not set(BASE_FILES).issubset(entries):
+            raise ValueError(f"Unexpected {key} manifest")
     if key == "wonders":
         entries.update({name: read(root, name) for name in WONDERS})
         shared = json.loads(entries["inputs.json"])
@@ -173,14 +186,14 @@ def build(out):
     kit["SHA256SUMS"] = manifest(kit)
     outputs.append(archive(out, KIT, kit))
     lines = ["# Afterbloom Paper Diorama", "", "Open the README inside your chosen ZIP. "
-             "The kit contains the six skill folders and one copy of Paper Town.", "",
+             "The kit contains the eight skill folders and one copy of Paper Town.", "",
              "| Local download | Bytes |", "| --- | ---: |"]
     sums = []
     for p in [outputs[-1], *outputs[1:-1], outputs[0]]:
         lines.append(f"| [{p.name}]({p.name}) | {p.stat().st_size:,} |")
         sums.append(f"{digest(p.read_bytes())}  {p.name}\n")
     (out / "Paper-Kit.sha256").write_bytes("".join(sums).encode())
-    lines.extend(["", "[Verify these eight ZIPs](Paper-Kit.sha256)", "",
+    lines.extend(["", "[Verify these ten ZIPs](Paper-Kit.sha256)", "",
                   "## Classic edition", "",
                   "Choose one language. All four editions use the same ID.", ""])
     for filename in ["Tidepost.zip"] + [f"afterbloom-paper-diorama-{locale}.zip"

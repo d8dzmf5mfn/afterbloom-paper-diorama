@@ -1,11 +1,13 @@
 ---
 name: afterbloom-paper-diorama
-description: 当用户指定 Afterbloom 早期的 2D 纸上微缩世界、96 色等距像素画、居民与车辆动画、Godot 渲染或随附示例时，使用此技能复现、扩展或评审作品。当前的 3D 方向、Blender 和普通游戏开发不属于此技能。 2D 地形、瀑布与四方向镜头.
+description: 当用户指定 Afterbloom 早期的 2D 纸上微缩世界、96 色等距像素画、居民与车辆动画、Godot 渲染或随附示例时，使用此技能复现、扩展或评审作品。当前的 3D 方向、Blender 和普通游戏开发不属于此技能。 2D 地形、瀑布与四方向镜头. 纸上地球
 ---
 
 # Afterbloom 纸上微缩世界
-按[2D 地形指南](references/terrain.zh-CN.md)从四个方向查看大西洋地图、山脉、山谷、峡谷、瀑布和流域。
 
+在经典技能目录运行 `python3 -B scripts/terrain.py --out ../atlas --download --earth` 进入实时大西洋半球，按 Z 切换视角。独立地球工坊支持离线运行。制作家具时使用 `$afterbloom-paper-furniture`。
+
+按[2D 地形指南](references/terrain.zh-CN.md)从四个方向查看大西洋地图、山脉、山谷、峡谷、瀑布和流域。
 
 只在指定旧版风格时使用。将制作过程放在副本中，让原始样例始终可供对照。与 3D 方案比较时，只改动用户指定的那一侧。
 
